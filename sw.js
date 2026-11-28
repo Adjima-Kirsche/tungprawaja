@@ -1,5 +1,5 @@
 // ทุ่งพระวาจา service worker — เปลี่ยนเลข VERSION ทุกครั้งที่อัปเดต index.html
-const VERSION = "tungprawaja-v8";
+const VERSION = "tungprawaja-v12";
 const FILES = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./icon-180.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener("activate", e => {
