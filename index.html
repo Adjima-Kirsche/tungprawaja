@@ -981,6 +981,46 @@ html[data-skin="clay"] .seg button[aria-pressed="true"]{color:var(--yel)}
 html[data-skin="clay"] .card.sky .pchip.on{background:var(--yel);border-color:var(--yel);color:#2b4795}
 html[data-skin="clay"] .lit-n{color:inherit}
 html[data-skin="clay"] .card.cream,html[data-skin="clay"] .card.saint{border-top:3px solid #f6cd3c}
+/* clay + pet: "sky" cards are light with dark text, so every box inside them stays readable */
+html[data-skin="clay"] .card.sky{background:#e3eafb;border-color:#5a83df;color:#2b4795;--ink:#2b4795;--muted:#55689f;--cobalt:#5a83df;--pastel:#c9d6f5}
+html[data-skin="clay"] .card.sky .eyebrow,html[data-skin="clay"] .card.sky .typehead{color:#4a70cc}
+html[data-skin="clay"] .card.sky .pillbtn,html[data-skin="clay"] .card.sky .chip{background:#fbf9f5;border-color:#5a83df;color:#2b4795}
+html[data-skin="clay"] .card.sky .pillbtn.on{background:#f6cd3c;border-color:#f6cd3c;color:#2b4795}
+html[data-skin="clay"] .card.sky .pillbtn.big{background:#5a83df;border-color:#5a83df;color:#f6cd3c}
+html[data-skin="clay"] .card.sky .presets button{background:#fbf9f5;border-color:#5a83df;color:#2b4795}
+html[data-skin="clay"] .card.sky .presets button[aria-pressed="true"]{background:#5a83df;color:#f6cd3c}
+html[data-skin="pet"] .card.sky{background:#ebe8f6;border-color:#3b3866;color:#34315a;--ink:#34315a;--muted:#6e6a8f;--cobalt:#565186;--pastel:#d3cfe8}
+html[data-skin="pet"] .card.sky .pillbtn,html[data-skin="pet"] .card.sky .chip{background:#fffcf3;border-color:#3b3866;color:#3b3866}
+html[data-skin="pet"] .card.sky .pillbtn.on{background:#f6c35b;border-color:#3b3866;color:#3b3866}
+html[data-skin="pet"] .card.sky .pillbtn.big{background:#565186;border-color:#3b3866;color:#fffcf3}
+html[data-skin="pet"] .card.sky .presets button{background:#fffcf3;border-color:#3b3866;color:#3b3866}
+html[data-skin="pet"] .card.sky .presets button[aria-pressed="true"]{background:#565186;color:#f6c35b}
+/* light boxes inside a filled card always use dark text */
+html[data-skin="clay"] .card.night .pass,html[data-skin="clay"] #dayDetail .pass,html[data-skin="clay"] .card.night .counter{color:#2b4795;--ink:#2b4795;--muted:#55689f;--cobalt:#5a83df}
+html[data-skin="pet"] .card.night .pass,html[data-skin="pet"] #dayDetail .pass,html[data-skin="pet"] .card.night .counter{color:#34315a;--ink:#34315a;--muted:#6e6a8f;--cobalt:#565186}
+/* readability pass: the "now" tag, filled areas dark enough for yellow text, small labels on coloured cards */
+.nowtag{color:#1d2a48!important;border-color:#1d2a48!important}
+html[data-skin="clay"]{--deep:#3357b5;--teal-d:#3357b5}
+html[data-skin="clay"] .tabs button[aria-selected="true"],html[data-skin="clay"] .seg button[aria-pressed="true"],html[data-skin="clay"] .pillbtn.big,html[data-skin="clay"] .card.sky .pillbtn.big,html[data-skin="clay"] .card.sky .presets button[aria-pressed="true"]{background:#3357b5;border-color:#3357b5}
+html[data-skin="clay"] .card.night,html[data-skin="clay"] #dayDetail,html[data-skin="clay"] .sthead{background:#3357b5;border-color:#3357b5}
+html[data-skin="clay"] .sthead .typehead{color:#f6cd3c}
+html[data-skin="clay"] .cate-b .vr{color:#2b4795;border-color:#2b4795}
+html[data-skin="clay"] .card.cream .typehead,html[data-skin="clay"] .card .typehead{color:#3357b5}
+html[data-skin="clay"] .card.night .typehead,html[data-skin="clay"] #dayDetail .typehead{color:#f6cd3c}
+html[data-skin="ink"] #dayDetail .tg{background:transparent;border-color:#fff;color:#fff}
+html[data-skin="ink"] #dayDetail .tg.on{background:#fff;color:#2d5a80}
+html[data-skin="foam"] .brand b{color:#1d5e98}
+html[data-skin="foam"] .card.sky{--muted:#24425f;--ink:#12304d;color:#12304d}
+html[data-skin="foam"] .card.sky .typehead,html[data-skin="foam"] .card.cream .typehead,html[data-skin="foam"] .card .typehead{color:#174d7f}
+html[data-skin="foam"] .card.cream{--muted:#2e3a46;--ink:#12304d;color:#12304d}
+html[data-skin="foam"] .card.cream .eyebrow,html[data-skin="foam"] .card.sky .eyebrow{color:#12304d}
+html[data-skin="foam"] .wkd,html[data-skin="foam"] .hkey{color:#24425f}
+html[data-skin="foam"] .card.sky .note,html[data-skin="foam"] .card.cream .note{color:#24425f}
+html[data-skin="clay"] .sthead .typehead,html[data-skin="clay"] .card.night .typehead,html[data-skin="clay"] #dayDetail .typehead{color:#f6cd3c}
+html[data-skin="clay"] .day.today small,html[data-skin="clay"] .myst li.cur small,html[data-skin="clay"] .myst li.cur{color:#2b4795}
+html[data-skin="foam"] .card.night .typehead,html[data-skin="foam"] #dayDetail .typehead{color:#f6e58d}
+html[data-skin="foam"] #dayDetail{--muted:#c6dbe8;--ink:#fbf8dc;color:#fbf8dc}
+html[data-skin="foam"] #dayDetail .eyebrow,html[data-skin="foam"] #dayDetail .note{color:#e4eff6}
 </style>
 
 <script>try{var _o=JSON.parse(localStorage.getItem("meadowBible1y")||"{}");document.documentElement.dataset.skin=_o.skin||"clay"}catch(e){document.documentElement.dataset.skin="clay"}</script>
@@ -1135,15 +1175,6 @@ html[data-skin="clay"] .card.cream,html[data-skin="clay"] .card.saint{border-top
       </article>
     </div>
 
-    <div class="gband gingham" aria-hidden="true"></div>
-
-    <article class="card cream">
-      <div class="eyebrow"><span>คำภาวนาส่วนตัว</span><span class="typehead">my prayers</span></div>
-      <label for="pText" class="note" style="font-size:.85rem">เขียนสิ่งที่อยากวอนขอ ขอบพระคุณ หรือคนที่อยากภาวนาให้</label>
-      <textarea id="pText" placeholder="ข้าแต่พระเจ้า วันนี้ลูกขอ…"></textarea>
-      <button class="pillbtn" id="pSave" type="button">บันทึกคำภาวนา</button>
-      <div class="entries" id="entries"></div>
-    </article>
     <p class="note">คำภาวนาภาษาไทยในหน้านี้แปลจากต้นฉบับภาษาอังกฤษ ไม่ใช่ฉบับทางการของพระศาสนจักรในไทย · คำภาวนาส่วนตัวจะเก็บไว้ในเครื่องนี้เท่านั้น</p>
   </section>
 
@@ -1190,8 +1221,8 @@ html[data-skin="clay"] .card.cream,html[data-skin="clay"] .card.saint{border-top
 
   <!-- JOURNAL: count blessings, silent prayer, diary -->
   <section id="v-journal" hidden style="display:flex;flex-direction:column;gap:14px">
-    <div class="sec-h"><h2>บันทึกใจ</h2><span class="note">นับพระพร · เข้าเงียบ · ไดอารี่</span></div>
-    <div class="seg" id="jSeg"><button type="button" data-j="bless" aria-pressed="true">นับพระพร</button><button type="button" data-j="silent" aria-pressed="false">เข้าเงียบ</button><button type="button" data-j="diary" aria-pressed="false">ไดอารี่</button></div>
+    <div class="sec-h"><h2>บันทึกใจ</h2><span class="note">นับพระพร · คำภาวนา · เข้าเงียบ · ไดอารี่</span></div>
+    <div class="seg" id="jSeg"><button type="button" data-j="bless" aria-pressed="true">นับพระพร</button><button type="button" data-j="prayer" aria-pressed="false">คำภาวนา</button><button type="button" data-j="silent" aria-pressed="false">เข้าเงียบ</button><button type="button" data-j="diary" aria-pressed="false">ไดอารี่</button></div>
 
     <div class="jpanel" id="jBless">
       <article class="card cream">
@@ -1208,9 +1239,19 @@ html[data-skin="clay"] .card.cream,html[data-skin="clay"] .card.saint{border-top
       </article>
       <article class="card sky">
         <div class="eyebrow"><span>คำภาวนาที่ได้รับคำตอบแล้ว</span><span class="typehead">answered</span></div>
-        <div class="note" style="font-size:.85rem">ดึงมาจาก "คำภาวนาส่วนตัว" ในแท็บภาวนา ข้อที่กด "ได้รับคำตอบแล้ว" จะมาอยู่ที่นี่และนับรวมเป็นพระพรด้วย</div>
+        <div class="note" style="font-size:.85rem">ดึงมาจาก "คำภาวนา" ในหน้านี้ ข้อที่กด "ได้รับคำตอบแล้ว" จะมาอยู่ที่นี่และนับรวมเป็นพระพรด้วย</div>
         <div class="entries" id="blAns"></div>
         <button class="linkbtn" type="button" id="blGoPray" style="align-self:flex-start">ไปที่คำภาวนาส่วนตัว →</button>
+      </article>
+    </div>
+
+    <div class="jpanel" id="jPrayer" hidden>
+      <article class="card cream">
+        <div class="eyebrow"><span>คำภาวนาส่วนตัว</span><span class="typehead">my prayers</span></div>
+        <label for="pText" class="note" style="font-size:.85rem">เขียนสิ่งที่อยากวอนขอ ขอบพระคุณ หรือคนที่อยากภาวนาให้</label>
+        <textarea id="pText" placeholder="ข้าแต่พระเจ้า วันนี้ลูกขอ…"></textarea>
+        <button class="pillbtn" id="pSave" type="button">บันทึกคำภาวนา</button>
+        <div class="entries" id="entries"></div>
       </article>
     </div>
 
@@ -3462,9 +3503,9 @@ if("serviceWorker" in navigator&&location.protocol==="https:"&&location.hostname
 S.bless=S.bless||[];S.diary=S.diary||[];S.silent=S.silent||{};S.retreatDone=S.retreatDone||[];
 let jMode="bless";
 function jShow(m){jMode=m;document.querySelectorAll("#jSeg [data-j]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.j===m));
-  [["bless","jBless"],["silent","jSilent"],["diary","jDiary"]].forEach(([x,id])=>document.getElementById(id).hidden=x!==m);renderJournal()}
+  [["bless","jBless"],["prayer","jPrayer"],["silent","jSilent"],["diary","jDiary"]].forEach(([x,id])=>document.getElementById(id).hidden=x!==m);renderJournal()}
 document.querySelectorAll("#jSeg [data-j]").forEach(b=>b.onclick=()=>jShow(b.dataset.j));
-function renderJournal(){if(jMode==="bless")renderBless();else if(jMode==="silent")renderSilent();else renderDiary()}
+function renderJournal(){if(jMode==="prayer")renderNotes();else if(jMode==="bless")renderBless();else if(jMode==="silent")renderSilent();else renderDiary()}
 const hhmm=t=>{const d=new Date(t);return`${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")} น.`};
 const sameMonth=(a,b)=>a.getFullYear()===b.getFullYear()&&a.getMonth()===b.getMonth();
 const onDay=(list,k)=>list.filter(e=>dkey(new Date(e.d))===k).length;
@@ -3481,12 +3522,12 @@ function renderBless(){
   box.querySelectorAll("[data-bld]").forEach(b=>b.onclick=()=>{blDel=+b.dataset.bld;renderBless()});
   box.querySelectorAll("[data-blc]").forEach(b=>b.onclick=()=>{blDel=null;renderBless()});
   box.querySelectorAll("[data-blx]").forEach(b=>b.onclick=()=>{S.bless.splice(+b.dataset.blx,1);blDel=null;save();renderBless()});
-  document.getElementById("blAns").innerHTML=ans.length?ans.map(e=>`<div class="entry ans"><p>${esc(e.t)}</p><div class="meta"><span class="when">ภาวนาเมื่อ ${dShort(new Date(e.d))} · ได้รับคำตอบแล้ว 🙏</span></div></div>`).join(""):'<p class="note" style="margin:0">ยังไม่มี เมื่อคำภาวนาข้อไหนได้รับคำตอบ ไปกด "ได้รับคำตอบแล้ว" ในแท็บภาวนา แล้วจะมาแสดงที่นี่</p>';
+  document.getElementById("blAns").innerHTML=ans.length?ans.map(e=>`<div class="entry ans"><p>${esc(e.t)}</p><div class="meta"><span class="when">ภาวนาเมื่อ ${dShort(new Date(e.d))} · ได้รับคำตอบแล้ว 🙏</span></div></div>`).join(""):'<p class="note" style="margin:0">ยังไม่มี เมื่อคำภาวนาข้อไหนได้รับคำตอบ ไปกด "ได้รับคำตอบแล้ว" ในหน้าคำภาวนา แล้วจะมาแสดงที่นี่</p>';
 }
 document.getElementById("blSave").onclick=()=>{const ta=document.getElementById("blText"),t=ta.value.trim();if(!t){ta.focus();return}
   S.bless.unshift({t,d:Date.now()});ta.value="";blDel=null;save();renderBless();
   const b=document.getElementById("blSave");b.textContent="✓ บันทึกแล้ว ขอบพระคุณพระเจ้า";b.classList.add("on");setTimeout(()=>{b.textContent="บันทึกพระพร";b.classList.remove("on")},1600)};
-document.getElementById("blGoPray").onclick=()=>{showView("pray");const el=document.getElementById("pText");if(el)el.scrollIntoView({block:"center"})};
+document.getElementById("blGoPray").onclick=()=>{jShow("prayer");const el=document.getElementById("pText");if(el)el.scrollIntoView({block:"center"})};
 
 // silent prayer
 const SIL_MED=[
