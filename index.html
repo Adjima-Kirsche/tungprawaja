@@ -2,14 +2,14 @@
 <title>ทุ่งพระวาจา</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sriracha&family=Instrument+Serif:ital@0;1&family=Courier+Prime&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sriracha&family=Instrument+Serif:ital@0;1&family=Courier+Prime&family=Righteous&family=Bebas+Neue&display=swap">
 <style>
 [hidden]{display:none!important}
 /* Layout: one phone-width column — striped header, tabs, meadow hero with verse, today's reading, then plan / 73 books views */
 :root{
   color-scheme:light;
   --paper:#f7faff; --white:#ffffff; --pastel:#d6e4fb; --pastel-2:#eaf1fd;
-  --cobalt:#1f4fbf; --ink:#1a2f66; --muted:#5a6d99; --butter:#fff1a6; --done:#2f8f6b;
+  --cobalt:#0b6f86; --ink:#1a2f66; --muted:#5a6d99; --butter:#fff1a6; --done:#2f8f6b;
   --thai:"Sriracha",system-ui,sans-serif;
   --accent:"Instrument Serif","Sriracha",Georgia,serif;
 }
@@ -109,7 +109,7 @@ textarea:focus-visible{outline:2px solid var(--cobalt);outline-offset:2px}
 .gingham{background-color:var(--white);background-image:linear-gradient(90deg,var(--ging) 50%,transparent 50%),linear-gradient(var(--ging) 50%,transparent 50%);background-size:22px 22px}
 .gband{height:18px;border-block:1.5px solid var(--cobalt)}
 .saints{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:18px;border:1.5px solid var(--cobalt);border-radius:18px}
-.frame{display:flex;flex-direction:column;box-shadow:4px 5px 0 rgba(31,79,191,.25);min-width:0}
+.frame{display:flex;flex-direction:column;box-shadow:4px 5px 0 rgba(6,72,88,.25);min-width:0}
 .frame .pic{aspect-ratio:3/4;width:100%;max-width:100%;background:var(--pastel);border:1.5px solid var(--cobalt);border-bottom:0;overflow:hidden;display:block}
 .frame .pic img,.frame .pic svg{width:100%;height:100%;object-fit:cover;display:block}
 .frame .label{background:var(--cream);border:1.5px solid var(--cobalt);padding:8px 6px;text-align:center;display:flex;flex-direction:column;gap:2px}
@@ -130,7 +130,7 @@ textarea{width:100%;box-sizing:border-box;min-height:110px;resize:vertical;borde
 .pchips{display:flex;gap:8px;flex-wrap:wrap}
 .pchip{border:1.5px solid var(--cobalt);border-radius:99px;padding:6px 14px;background:var(--white);color:var(--cobalt);font:inherit;font-weight:600;cursor:pointer;min-height:40px}
 .pchip.on{background:var(--done);border-color:var(--done);color:var(--white)}
-.card.now{box-shadow:0 0 0 3px var(--butter),4px 5px 0 rgba(31,79,191,.25)}
+.card.now{box-shadow:0 0 0 3px var(--butter),4px 5px 0 rgba(6,72,88,.25)}
 .nowtag{background:var(--butter);color:var(--cobalt);border:1px solid var(--cobalt);border-radius:99px;padding:0 8px;font-size:.72rem;margin-left:6px}
 .hist{display:flex;flex-direction:column;margin-top:8px}
 .hrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 0;border-top:1px dashed var(--pastel);font-size:.85rem}
@@ -139,7 +139,7 @@ textarea{width:100%;box-sizing:border-box;min-height:110px;resize:vertical;borde
 .dot.on{background:var(--cobalt);color:var(--white)}
 .hkey{display:flex;gap:10px;flex-wrap:wrap;font-size:.72rem;color:var(--muted);margin-top:6px}
 .saints{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:18px;border:1.5px solid var(--cobalt);border-radius:18px}
-.frame{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;box-shadow:4px 5px 0 rgba(31,79,191,.25);min-width:0;transition:transform .2s}
+.frame{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;box-shadow:4px 5px 0 rgba(6,72,88,.25);min-width:0;transition:transform .2s}
 .frame:hover{transform:translateY(-2px) rotate(-1deg)}
 .frame:active{transform:scale(.97)}
 .frame:focus-visible{outline:2px solid var(--cobalt);outline-offset:4px}
@@ -150,7 +150,7 @@ textarea{width:100%;box-sizing:border-box;min-height:110px;resize:vertical;borde
 .frame .label .st{font-family:var(--type);font-size:.72rem;color:var(--muted)}
 .frame.done .label{background:#e3f3ea}
 .frame.done .label .st{color:var(--done)}
-.frame.now{box-shadow:0 0 0 3px var(--butter),4px 5px 0 rgba(31,79,191,.25)}
+.frame.now{box-shadow:0 0 0 3px var(--butter),4px 5px 0 rgba(6,72,88,.25)}
 .sheet{position:fixed;inset:0;z-index:50;display:flex;align-items:flex-end;justify-content:center}
 .sheet-bg{position:absolute;inset:0;background:rgba(26,47,102,.35)}
 .sheet-body{position:relative;width:100%;max-width:520px;max-height:88%;overflow-y:auto;background:var(--paper);border:1.5px solid var(--cobalt);border-bottom:0;border-radius:22px 22px 0 0;
@@ -253,7 +253,7 @@ body.editing .ptx{outline:1.5px dashed var(--cobalt);outline-offset:3px;border-r
 .card.saint{background:var(--white);background-image:linear-gradient(90deg,var(--ging) 50%,transparent 50%),linear-gradient(var(--ging) 50%,transparent 50%);background-size:22px 22px}
 .card.saint>*{position:relative}
 .saint-row{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;align-items:start}
-.sframe{display:flex;flex-direction:column;box-shadow:4px 5px 0 rgba(31,79,191,.25);transform:rotate(-2deg)}
+.sframe{display:flex;flex-direction:column;box-shadow:4px 5px 0 rgba(6,72,88,.25);transform:rotate(-2deg)}
 .spic{display:block;aspect-ratio:1;width:100%;border:1.5px solid var(--cobalt);border-bottom:0;background:var(--pastel);overflow:hidden}
 .spic svg{width:100%;height:100%;display:block}
 .sframe figcaption{background:var(--cream);border:1.5px solid var(--cobalt);font-family:var(--type);font-size:.66rem;color:var(--muted);text-align:center;padding:4px 2px;line-height:1.3}
@@ -279,7 +279,7 @@ body.editing .ptx{outline:1.5px dashed var(--cobalt);outline-offset:3px;border-r
 .cel[hidden]{display:none!important}
 #celFx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .cel-card{position:relative;width:100%;max-width:400px;max-height:100%;overflow-y:auto;background:var(--paper);border:1.5px solid var(--cobalt);border-radius:22px;
-  box-shadow:6px 7px 0 rgba(31,79,191,.25);padding:0 20px 20px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;animation:celIn .45s cubic-bezier(.2,1.4,.4,1)}
+  box-shadow:6px 7px 0 rgba(6,72,88,.25);padding:0 20px 20px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;animation:celIn .45s cubic-bezier(.2,1.4,.4,1)}
 .cel-band{align-self:stretch;height:16px;margin:0 -20px;border-bottom:1.5px solid var(--cobalt)}
 .cel-lamb{width:120px;height:120px;margin-top:6px}
 .cel-lamb svg{width:100%;height:100%;display:block}
@@ -310,7 +310,7 @@ img,svg,canvas,textarea{max-width:100%}
 @media (min-width:540px){
   .stripes{display:none}
   .wrap{box-sizing:border-box;max-width:min(600px,calc(100% - 32px));margin:20px auto 28px;border:1.5px solid var(--cobalt);border-radius:26px;
-    box-shadow:6px 7px 0 rgba(31,79,191,.25);padding:4px 22px 32px}
+    box-shadow:6px 7px 0 rgba(6,72,88,.25);padding:4px 22px 32px}
   .tabs button{font-size:.92rem;padding:8px 12px}
   .hero{max-height:min(480px,52vh)}
 }
@@ -329,7 +329,7 @@ img,svg,canvas,textarea{max-width:100%}
 @media (min-width:700px){
   .sheet{align-items:center;padding:24px}
   .sheet-body{max-width:680px;max-height:86vh;border:1.5px solid var(--cobalt);border-radius:22px;
-    padding-block:16px 20px;box-shadow:6px 7px 0 rgba(31,79,191,.25)}
+    padding-block:16px 20px;box-shadow:6px 7px 0 rgba(6,72,88,.25)}
   .grab{display:none}
   @keyframes up{from{transform:translateY(18px) scale(.98);opacity:.4}}
 }
@@ -357,7 +357,7 @@ h3{font-size:1.15rem;line-height:1.45}
 /* ---------- Header logo: picture mark + highlighted name ---------- */
 .top{gap:12px;padding-top:16px}
 .brand{flex-direction:row;align-items:center;gap:12px;min-width:0;line-height:1.15}
-.logo{flex:none;width:52px;height:52px;border-radius:15px;border:1.5px solid var(--cobalt);overflow:hidden;background:var(--pastel);box-shadow:3px 4px 0 rgba(31,79,191,.25);transform:rotate(-4deg)}
+.logo{flex:none;width:52px;height:52px;border-radius:15px;border:1.5px solid var(--cobalt);overflow:hidden;background:var(--pastel);box-shadow:3px 4px 0 rgba(6,72,88,.25);transform:rotate(-4deg)}
 .logo svg,.logo img{display:block;width:100%;height:100%;object-fit:cover}
 .brand-t{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0}
 .brand b{font-size:1.7rem;line-height:1.25;color:var(--cobalt);padding:0 6px;margin-left:-6px;border-radius:6px;
@@ -391,9 +391,9 @@ h3{font-size:1.15rem;line-height:1.45}
 .tabs button:nth-child(1),.tabs button:nth-child(2){grid-column:span 3}
 .tabs button:nth-child(3){grid-column:span 6}
 .tabs button[aria-selected="true"],.seg button[aria-pressed="true"]{color:var(--butter)}
-@media (min-width:820px){
-  .tabs{display:flex;gap:6px;border-radius:99px}
-  .tabs button{flex:1 0 auto;padding:8px 14px;white-space:nowrap;font-size:.98rem}
+@media (min-width:1000px){
+  .tabs{display:flex;gap:4px;border-radius:99px}
+  .tabs button{flex:1 1 auto;padding:8px 10px;white-space:nowrap;font-size:.95rem}
 }
 /* ---------- Liturgical season banner (saint card and calendar day detail). Colour follows the season ---------- */
 .lit{--lc:#2f8f6b;--lx:#1f6f52;--lt:#e6f5ee;display:flex;gap:12px;background:var(--lt);border:1.5px solid var(--lc);border-radius:14px;padding:10px 14px}
@@ -408,7 +408,7 @@ h3{font-size:1.15rem;line-height:1.45}
 .lit-f{font-size:1.45rem;line-height:1.4;color:var(--ink)}
 .lit-w{font-size:.92rem;line-height:1.55;color:var(--ink)}
 .lit-x{font-size:.82rem;color:var(--muted)}
-.lit.big{border-width:2px;padding:14px 16px;box-shadow:4px 5px 0 rgba(31,79,191,.18)}
+.lit.big{border-width:2px;padding:14px 16px;box-shadow:4px 5px 0 rgba(6,72,88,.18)}
 .lit.big::before{width:10px}
 .lit.big .lit-n{font-size:1.5rem}
 .lit.big .lit-f+.lit-n{font-size:1.1rem}
@@ -420,7 +420,7 @@ h3{font-size:1.15rem;line-height:1.45}
 .st-others{display:flex;flex-direction:column;gap:12px}
 .st-lbl{align-self:flex-start;background:var(--cobalt);color:var(--butter);border-radius:99px;padding:2px 14px;font-size:.9rem}
 .st-o{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;align-items:start}
-.spic.sm{border-bottom:1.5px solid var(--cobalt);border-radius:14px;box-shadow:3px 4px 0 rgba(31,79,191,.25)}
+.spic.sm{border-bottom:1.5px solid var(--cobalt);border-radius:14px;box-shadow:3px 4px 0 rgba(6,72,88,.25)}
 .st-q{font-size:.95rem;line-height:1.6;color:var(--cobalt);border-top:1px dashed var(--pastel);padding-top:6px;margin-top:4px}
 .st-q span{display:block;color:var(--muted);font-size:.78rem}
 .st-src{align-self:flex-start;background:rgba(255,255,255,.92);border-radius:10px;padding:4px 10px}
@@ -496,11 +496,113 @@ h3{font-size:1.15rem;line-height:1.45}
 .cred dd{line-height:1.75}
 @media (min-width:1000px){.cate-b{font-size:1.12rem;padding:16px 22px}.cate .ct{font-size:1.2rem}}
 .badge.vtheme{background:var(--cobalt);color:var(--butter);border-color:var(--cobalt)}
+/* ---------- Tabs: seven of them. Narrow and tablet: two rows (3 + 4). Desktop: one row ---------- */
+.tabs button:nth-child(n+4){grid-column:span 3;white-space:nowrap}
+.nw{white-space:nowrap}
+@media (max-width:360px){.tabs button{font-size:.8rem;padding:8px 2px}}
+/* ---------- บันทึกใจ tab ---------- */
+.jpanel:not([hidden]){display:flex;flex-direction:column;gap:14px}
+.bl-today{display:flex;align-items:center;gap:10px;justify-content:center;flex-wrap:wrap;font-size:.9rem;color:var(--cobalt)}
+.bl-today .beads{gap:6px}
+.entry.bless{border-color:var(--done);background:#f3fbf6}
+.entry .when{color:var(--muted)}
+.silclock{font-family:var(--accent);font-size:4.2rem;line-height:1;text-align:center;color:var(--cobalt);font-variant-numeric:tabular-nums;padding-top:6px}
+.sil-state{text-align:center;min-height:1.4em;font-size:.9rem}
+.presets{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.presets button{border:1.5px solid var(--cobalt);background:var(--white);color:var(--cobalt);font:inherit;font-size:.88rem;border-radius:99px;padding:5px 12px;min-height:38px;cursor:pointer}
+.presets button[aria-pressed="true"]{background:var(--cobalt);color:var(--butter)}
+.presets button:disabled{opacity:.45;cursor:default}
+.ret-days{display:flex;gap:6px;flex-wrap:wrap}
+.ret-days span{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--cobalt);display:grid;place-items:center;font-size:.8rem;color:var(--cobalt);background:var(--white)}
+.ret-days span.on{background:var(--cobalt);color:var(--butter)}
+.ret-days span.cur{background:var(--butter)}
+.ret-pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.ret-opt{all:unset;box-sizing:border-box;cursor:pointer;border:1.5px solid var(--cobalt);border-radius:14px;padding:12px 14px;background:var(--pastel-2);display:flex;flex-direction:column;gap:4px}
+.ret-opt b{color:var(--cobalt);font-size:1.05rem}
+.ret-opt span{font-size:.85rem;color:var(--ink)}
+.ret-opt:focus-visible{outline:2px solid var(--cobalt);outline-offset:2px}
+.dy-prompt{background:var(--white);border:1.5px dashed var(--cobalt);border-radius:12px;padding:8px 12px;color:var(--cobalt);font-size:.95rem}
+.moods{display:flex;gap:6px;flex-wrap:wrap}
+.moods button{border:1.5px solid var(--cobalt);background:var(--white);color:var(--cobalt);font:inherit;font-size:.85rem;border-radius:99px;padding:3px 12px;min-height:34px;cursor:pointer}
+.moods button[aria-pressed="true"]{background:var(--cobalt);color:var(--butter)}
+.entry .mood{display:inline-block;background:var(--butter);color:var(--ink);border-radius:99px;padding:0 9px;margin-right:6px;font-size:.75rem}
+#shList li b{color:var(--ink)}
+#shList li span{display:block;font-size:.88rem;color:var(--ink);font-weight:400}
+/* ================= Theme: teal & cream blocks with yellow sunbursts ================= */
+:root{
+  --teal:#0b7d96; --teal-d:#06627a; --sun:#f5c832; --peri:#8c97f0; --rose:#f2a9b8;
+  --cobalt:#0b7d96; --ink:#0d4553; --muted:#4f7a84; --butter:#f7d75e;
+  --pastel:#c8e6ec; --pastel-2:#e2f3f5; --white:#fffdf5; --paper:#fff9e4; --cream:#fbeebb;
+  --ging:rgba(11,125,150,.12);
+  --accent:"Righteous","Sriracha",system-ui,sans-serif;
+  --type:"Bebas Neue","Sriracha",system-ui,sans-serif;
+}
+html{background:var(--teal)}
+.wrap{background:var(--cream);overflow:hidden}
+.stripes{display:none}
+/* the teal band: header and tab bar, full width of the panel */
+.band{display:flex;flex-direction:column;gap:16px;background:var(--teal);box-shadow:0 0 0 100vmax var(--teal);clip-path:inset(0 -100vmax);padding:6px 0 22px;position:relative}
+.band::after{content:none}
+.band>*{position:relative;z-index:1}
+.brand b{color:var(--cream);background:none;padding:0;margin:0;letter-spacing:.01em}
+.brand span{font-family:var(--type);font-style:normal;color:var(--sun);letter-spacing:.08em;text-transform:uppercase}
+.logo{border-color:var(--cream);box-shadow:4px 5px 0 rgba(0,0,0,.22)}
+.helpbtn{background:transparent;border-color:var(--cream);color:var(--cream)}
+.helpbtn span{color:var(--cream)}
+.seal{background:var(--sun);border-color:var(--cream);color:var(--teal-d);font-family:var(--type);font-style:normal;letter-spacing:.04em}
+.tabs{background:var(--cream);border-color:var(--cream)}
+.tabs button{color:var(--teal-d)}
+.tabs button[aria-selected="true"]{background:var(--teal-d);color:var(--sun)}
+/* big headings with a sunburst behind, like the reference */
+.sec-h h2{position:relative;z-index:0;font-size:1.9rem;color:var(--teal);padding-left:6px}
+.sec-h h2::before{content:"";position:absolute;left:-14px;top:50%;width:62px;height:62px;transform:translateY(-50%);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 0L57 36L86 14L64 43L100 50L64 57L86 86L57 64L50 100L43 64L14 86L36 57L0 50L36 43L14 14L43 36Z' fill='%23f5c832'/%3E%3C/svg%3E") center/contain no-repeat;z-index:-1;opacity:.85}
+.sthead{background:var(--teal);border-color:var(--teal)}
+.sthead h2{color:var(--cream);background:none;padding-left:46px;margin-left:0;position:relative}
+.sthead h2::before{content:"";position:absolute;left:0;top:50%;width:40px;height:40px;transform:translateY(-50%);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 0L57 36L86 14L64 43L100 50L64 57L86 86L57 64L50 100L43 64L14 86L36 57L0 50L36 43L14 14L43 36Z' fill='%23f5c832'/%3E%3C/svg%3E") center/contain no-repeat}
+.sthead .typehead{color:var(--sun)}
+/* Latin labels in condensed caps */
+.typehead{font-family:var(--type);font-size:1rem;letter-spacing:.08em;color:var(--teal)}
+.eyebrow{flex-wrap:wrap;row-gap:2px}
+.eyebrow>span:first-child{flex:none}
+.it{font-family:var(--accent);font-style:normal}
+.verse .lbl .it{font-family:var(--type);letter-spacing:.08em;text-transform:uppercase;font-size:1.05rem!important}
+.marquee{background:var(--teal-d);color:var(--sun);border-radius:0}
+.marquee div{font-family:var(--type);font-style:normal;letter-spacing:.1em;text-transform:uppercase;font-size:1.05rem}
+/* cards */
+.card{background:var(--white);border-color:var(--teal)}
+.card.sky{background:var(--pastel-2)}
+.card.cream{background:#fff6d6}
+.card.night{background:#dceff2}
+.card.saint{background-color:var(--white)}
+.pass-heart{background:#fff1c2}
+.squote{background:#fff6d6}
+.stat{background:var(--white);border-color:var(--teal)}
+.stat b{color:var(--teal)}
+.bar{border-color:var(--teal);background:var(--white)}
+.bar i{background:repeating-linear-gradient(90deg,var(--teal) 0 6px,var(--sun) 6px 12px)}
+.pillbtn{border-color:var(--teal);color:var(--teal-d)}
+.pillbtn.big{background:var(--teal);border-color:var(--teal);color:var(--cream)}
+.pillbtn.big:disabled{opacity:.45}
+.seg{border-color:var(--teal)}
+.seg button{color:var(--teal-d)}
+.seg button[aria-pressed="true"]{background:var(--teal-d);color:var(--sun)}
+.frame .label{background:#fff6d6}
+.silclock{font-family:var(--accent);color:var(--teal)}
+/* calendar levels in teal */
+.l0{background:var(--white)}.l1{background:#e1f2f4}.l2{background:#bfe3ea}.l3{background:#86ccd9}.l4{background:#3ea4bb;color:#fff}.l5{background:var(--teal-d);color:#fff}
+.cd.td{border-color:var(--teal-d)}
+/* desktop panel: no gap above the teal band */
+@media (min-width:540px){
+  .wrap{padding-top:0;border-color:var(--teal-d);box-shadow:8px 9px 0 rgba(0,0,0,.18)}
+  .band{padding-top:12px}
+}
+@media (min-width:1000px){.band{padding-top:16px}}
 </style>
 
 <div class="stripes" aria-hidden="true"></div>
-<div id="nojs" style="max-width:640px;margin:12px auto;padding:14px 16px;border:1.5px solid #1f4fbf;border-radius:14px;background:#fff1a6;color:#1a2f66;font-family:sans-serif;font-size:15px;line-height:1.6">ถ้าเห็นข้อความนี้ แปลว่าแอปยังไม่ทำงาน เพราะเปิดแบบ "ดูตัวอย่างไฟล์" · บนคอม: ดับเบิลคลิกไฟล์ให้เปิดใน Chrome, Edge หรือ Safari · บนไอแพดหรือไอโฟน: เปิดไฟล์ .html ตรง ๆ ไม่ได้ ให้เปิดผ่านลิงก์ของแอป (เช่น ลิงก์ GitHub Pages) ใน Safari หรือ Chrome</div>
+<div id="nojs" style="max-width:640px;margin:12px auto;padding:14px 16px;border:1.5px solid #0b6f86;border-radius:14px;background:#fff1a6;color:#1a2f66;font-family:sans-serif;font-size:15px;line-height:1.6">ถ้าเห็นข้อความนี้ แปลว่าแอปยังไม่ทำงาน เพราะเปิดแบบ "ดูตัวอย่างไฟล์" · บนคอม: ดับเบิลคลิกไฟล์ให้เปิดใน Chrome, Edge หรือ Safari · บนไอแพดหรือไอโฟน: เปิดไฟล์ .html ตรง ๆ ไม่ได้ ให้เปิดผ่านลิงก์ของแอป (เช่น ลิงก์ GitHub Pages) ใน Safari หรือ Chrome</div>
 <div class="wrap">
+  <div class="band">
   <header class="top">
     <div class="brand"><div class="logo" aria-hidden="true"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCACgAKADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD2yijPsaM1+pH4iFFFFABRRRQAUUUUAFFFFABRRQBk4oGKBk1MkJPQU6GLca1rW03Y4rixOLjSWp2YfDSqsoJaEjoak+xH0ro7fTGYZC1b/srj+Gvk8ZxbhMNPkq1Un5tH0WH4dr1Y80YN/I417Ur2qIptPIrrrjSyo+7WNdWe3PFengM7o4pKUJJp9UzhxeU1KDtJWZk7R6CjaPQU6RSjYNM3CvcTuro8hqzsytzSY5p+KMe1dVzDlGYoxT8e1GBRcOUZilp2KMUXDlG4op2Paii4cozFDkIhZ2CqBkknAH1NPxXzP+1FrOor4h0TQEupE082jXbwKxCySeYVBYd8BeM9Mmk3Y6MLhXXqKnex9KggqCpBBGQR3qSNcmvnr9lzWNSudM8QaJcXUktnaGCa3jdi3lF94YLnoDtBx6/WvoqFcmolL3bjr4Z0Krpt3saFnDlhXUafZgrkjgViaemSK6u2ULbD3r8v45zepgsLKVN+89F8/wDgH2/C+Xxr1VzrRakoAUYAwPSl6daQsBUTyV+Azm5Ntu7Z+qwp2VlsLNiSMxkkZ7jtWKwFzC6sB5qcN7+9aTPnpWVA+dVbHRywr2+G83q4DH01F+7NpNeuifyf4HJmuWwxeEqXXvRV0/TdfMxb2DaTxWWwIbGa6LUUAJrAlX56/qDLqvPTVz8Jx9LknoN20bam2mjbXo8xxchDto21NtNG00cwcpDtpdvsal20baOYOQi2+xpCtTbT6V8s/H34keNtL+KUvhrSNYvdIsLSCJ0+xuYmnLruLsw5Iz8oGcfKe9HMdGGwsq8+SJ9QbRXyr+1IP+Lj6H/2Cz/6OavMx8SPiH/0O/iD/wADpP8AGsjV9e1zX7uO513V73Upo08uOS7mMjKuc4BPQZ5obuezg8tlQqqo3c95/ZTH+n+K/wDrla/+hSV9NwryK/O7R/EniHw80x0HW9Q0wzgCU2c7ReZjOM464yfzrVHxK+IgHHjnxD/4HSf41LV1YMTlsqtZ1E9z9F7AgEYNdLBJmAD0r45/Zl+JHjXXfHt94Z13VrvV9P8AsTXay3beY9u6uoGHPO1txGD3Ax3r63gl8yDy1cq3Zh2NfmnG+TVMZhpU4fEtV6r/AD2PoeH8SsDiEqj02fzLzyVCzc1Sluri3bbcQj2YHg/SoHv5GHyIF9zzX891ealJwqJqS3T3P1mlS54qUNU+paurgRRHB+Y9B/Wqlgmbzf2QEmoUjmuZsKC7HqfT61o7EtLby1YFjyzepr6HhTJq2Y42Fbl/dwad/NbJfPfyPMz/ADGlgcJOlf35K1vXqZuoEEmsKVfmrWu5Mk1mSDJzX9OZdT5IJH4Tjpc82P2Umzmpypo2mu3mOflINlGyp9lG3ijmDlINgo2VPspdvtRzBykGyub8UfD/AMHeM2gfxPoFrqEkAKxSvuSRQecblIOPbOK6vbRto5io3i7xPM/+FC/CYf8AMnQf+BM//wAXXzv+0H4O8N+C/HOk2HhnS00+2n08zSIkjvufzWXOWJPQCvtPZXyV+1eMfE3Qf+wUf/R704yuz0MDUqSqpSk38yl+zr4F8KeNrzxFH4o0ePUVtI7doA8jpsLFw33WHXaOvpXu/wDwoX4S/wDQm2//AIET/wDxdeWfskDOo+Lv+uVr/wChS19P7aJSsxY2pUjWajJ/f5GF4T8F+FPBVrLb+F9DtdNWchpWiBZ5MdNzMSSBk4GcCuut59pHNZ4BBqVWNcWIoKqtTGlXlF3bNyO8BTa2GB7HkUZs+v2eLP0rHWQjvT/Ob1r57E8O4evLmqQT9UmexQzqtSVoTa9HY1Xu1VNqAKPRRgVnz3BbvUDSk96iZie9ehhMshRsorQ4sRj51dWyOVt3eq5Az0qcjNJtr2oJRVjy5Xk7k2yjZU+yjZxWXMdHIQbPajZU+yvEPj18TfGPgbW/DOheDI7QXeql2LzwiUuQ6okYDEAZLcn6dKabbsi6dB1JKKPaNlGzmvmix/aJ+Jmj+IX8OeK/hkL7U4Y/Okt9PEsc4jxkvsAkBXHORxXW6T+1J8N7mQW+uW2t6Dc5w0d1beaFPuUJb/x2m7p2NZ4GrHeJ7Vso2VzGifE34d+Iiq6P400aeRukT3Ihk/75k2mutVQ0YkXDIejDkH8anmMHSa0aIdtfIv7WYx8TtBH/AFCT/wCj3r7A2Cvkj9rqyuo/HvhzUWgcWkmnPAs2PlMiyliufXDA49KunL3kdOChaqi/+yIM6h4v/wCuVp/6FLX1Fsr5m/Y/srnZ4t1FoXFq/wBmgSYj5WdfMZlB7kBlz6ZFfT+0UVJe8xYyN6rIdtLtqV9kUJmlZY4xyXc7VH4niuO1n4q/DXQCy6p420aOResUNwJ3/wC+Y9xqOa+xzqk3okdZtNG2vEtU/am+H8M5tfDul674guTwqW1uIgx/4Ed3/jtcnc/tA/FfxD4jm8O+D/hrFZalGgke3vVklniQ4wzq3lqo+ZeSO4qkpN2sdEMDVlsj6Z2mjbXkX7PvxJ8S/EXQNdXxSLV7zTLqONZreIRbldWO0qOMgoeR1B9q9j2Um7OzMalBwk4sg2e1G2p9mBRsBpcxHIT7aNtT7TRsrn5jq5CDbXzN+0oMfGv4Z/8AXX/26ir6g218xftMDHxr+GX/AF1/9uoq1oS/eI6MLG1RHSfDsY/4KSxnp/xT8n/osV9d634P8KeJojH4i8NaRqykYxfWcc//AKEDXyJ8PP8AlJLH/wBi/J/6LFe4+JLb9pjTPFmpaj4T1TwBrmiSTlrTTNTt57SeGPsnmoSGI/vHr6DpXiZzFyxekraLyPr8I7U3pfUreIf2TPgR4gRyfBSaZK3/AC10u5kt8fRQxT/x2vPbv9jO90GZ7r4YfGHxLoLjmO3uz5sf0JjKcfVTXaL8ZPjP4eIXxx+zxrMsS8teeF9Qi1FSPUR8N+taGlftV/By8vxp2ta1feFL/ODaeJLCWyYH3Ygp/wCPVywq42mvck2vVS/zLnSw89JJfkeO6hp/7WHw0DTaroGk/ETSovvz6d/x8bfXaoV8/wDAHrR8I/Fn4cfFsN4W1jS0tdV34fQddgVy7r12bhhmHPGAw9K+rNI1zRfEGnrf6Hq9jqdq3SeznSZD/wACUkV8y/teeAvDl94G1Xx5HaCz8R6LHBcW+o2v7uVx5irscjlvvZB6qQMHqK7cHmUqs1Sqxs+6/wAjy8ZlFJR56ehjeLPjP4D+HNzH4L8K6M2tawjGKLRNChCpC/8AcYqCA2eqqGb1xVey8N/ta/EdRNDZ6P8ADfTZOVNzg3O36YdwfqEr0D9lT4feGPDPw40jxDZWCSa1rGmpe3mozDdM5kIbYrH7qDPQdeSck17trviXw74Y0833iPXdN0i2AJ86+uUgX82IzSxeZypzdOjH5v8Ay/4crCZRR5VOpqfNNj+xdFrEq3XxM+LHijxJMeXhgbyY8+gMhkOPoBXonh/9lL4EeHgjReBbbUJV/wCWupzSXWfqrNt/8dqDUP2q/hJHeGw8M3mseMb4cfZvDWmS3ZJ9N2Av61S/4W78dfEZ2+Df2er6whP3bzxVqkVkAPUwrlv1rjnUxs178ml5vl/yPShTw8NIpfmey6P4Y8N+HbfyfD+gaXpUeMbLG1jgH/joFfG9+P8AjYl8RCDz9gg/9FW1fQPhCz/aMu/GtlqnjvWvAmn6Cu83GkaNazzTSAqQo86QjaQ2DkZ6YxzXz/ff8pEfiL/14Qf+i7au3I48uLd3fT9UZ4tpwjpbX9GYv7Iw3Wnjg/8AT/B/KWvpTafSvm79kFc2Xjn/AK/4P5S19MbfevXrS99nyGJjeoyDZ7UbKn2Ubaz5jDkJ9g9KNlTbR6UYFYcx08pDsHpXy9+06uPjZ8Mcf89f/bqKvqfAr5c/afx/wuv4YEEH97/7dRVrhqi9tGLer/yNsPH30zd+Hv8Aykmj/wCxek/9FivXtf8Ahmdc+ImrX3gr9orxVoOrTXLPc6VFqcN9BbycfILZzlAOPl7V5D8PP+Uksef+hek/9Fiut+IVz+xzqfxO1rTvH+n2ej+JY7lkur6S0u7BpZeMuJ4wFf8A3s89ea4czUvrb5b7LZX69mfS4e3s9e/ex1raF+1b4Yy+m+N/A3jaBOBHrOnPp87j/fh+XP1rP1b4oeNLaw+xfGb9mnU72wUfvbrRfJ1y3x/e8sjcorN8PfCrwZfJHL8GP2lfE2nFuUtbbXYtUgHoDDIc/gTXQtYftXeEm3WeueCPiFaLx5d9bvpV2w9mT93n615z5G9eW/mnF/hob620v+f/AASj8Fpv2Y9V+KMur/Cu2i0bxX9kkSfSSLixcRkrvJtnIQkccqDjNT/tWf8AJv8A4y/68Yf/AEfHXT+APH2t+IviGdM8Z/BLW/CWvpau39rPFFd2jopXci3aYPJIwvfHtXMftWf8kB8Zf9eUP/o6OqoX+txvfpu79e5NW3sXb8rHQfs7/wDJF/B//YAt/wD0Fa434qXv7LWi/GW91Lx5pkfiTxu4hD6THDcanKmIxsAtwTGhK7TggZyD3rsv2d/+SL+EP+wBb/8AoK0njT4g+KNF+JN9ovw++BeseI9a8uMTa3MIrCyfKgqPtLcyBQcEdiCO1TJv6zK1/k7de76Dhb2Sv+Vzm9O+J/xMvrMWPwl/ZtvdL088x3XiGaHR4QOx8hRuI+lXv+EY/ao8TNv1b4keDfBsEnWHQNKa9lQem+fjPuKRdF/aq8XHfqfi/wAF+ALV+DFo9k2pXKj3eX5M+4rlfEPwu+GmmK03xm/aP8SavIv37W/8RJYxH1AgjOcewprkvaPLfyTk/wAdBu9tb/l/wTtvB3w6t/D3xN06/wDE3x+8U+KNfiMnkaTeatFBBMSjBv8ARE5YAEnHbAPavEr7/lIj8Rf+wfB/6Ltq9A+FN5+yTa/FbTNL+Fek2l/4kbzBBqcNjdXJiIjYsTcyghMruGc98d68+vv+UiHxF/68IP8A0XbV6WU3WMfNf4eqt1XQwxFvZq3fpr0M39j1c2Xjo/8AUQt/5S19NFR6V80fsdDNh464/wCYhb/+gy19PbfauzEStUZ8zWjebIdg9KTYPSp9vtRt9qy5jLlFeSOPhiM+g61A1wx+4AorLm1KFRiEeYfXoKz5ru4m4eQ4/urwK/I8x4vxNe8ab5V5b/f/AJWPVjSpw82bMt5Ch/eTgn0Bya+YP2kbhbr42/DPyg2BNjkdf9Kir6Arxf47+B4vF17ok8WpS2F9Zxy+VKi7hgsp5GQQQQCCDWXC2aqlmtOtiHprd6v7LLc+hR1rVfFvwx/avj+KGneBNQ8TacNM+xmO0Yrgsu1skKxBGBwVwc9a9Ki/bK+EmrwCw+IHgnX9Jc8NDqGnx3cQ/Xd/47XztbWfxy8MMH0bxmdTjXpFcT+Zn/gMwP6NVuf4yfEixi+z+OPh1ZatbjhnNsygj6jen6V+wynluYyU1UXN5Oz+7/gHRTxMoaReh9ACP9iP4nXAaI+ELK+k5VkL6NMre3+r5/Ouns/gHqWk2iXvwi+O3jDR7c/NFb3V0msWR9AFft+Jr5MTxx+z94jyniP4ez6NM33pLOPgH6xMp/Na0dF8JfDqW/F58K/jXqPhe8zlITemIg/QmNj+tVPKZpWp1X6PVf18jaOJT3ivlofZ/wAPY/j3p3ixtL+I9x4O1vQ/Id49Z0sSW1z5gI2q8BG3nnkYxjvXIftWf8kB8Zf9eMP/AKPjrynTfid+1B8OlWS4Ol/EvRYxy6r/AKRt9QyBWz7kPUXxQ/aE8F/Ff9nvxfZQJcaH4hFlGsujahgSErNHu8t+kmO44Yd1rghl9ejiIzlFWuttt+xtUxEJU3FPXzPe/wBnf/kjHhD/ALAFv/6CtWPG1v8AtC6x43udM8Eah4N8M+G4whi1e8jkvb2UlRuxDgIuGyBnOQAc84Hh/hT9pHwh8Mfg74R0bT7S58UeJ20S2hXSdOP+rcoDiWTB2n/ZUM3qBWdqfjz9qD4ixPNc6vpfwz0dxnZCNtxt93bc4P4p9KlZdXq1pTjFW8/8v6QRxEI01G7v5HrGofs/RX9o198Yfjh4x16Dq8Laguk2Pv8Au07f8CrnBe/sRfDKdvKTwdd3kXVkifWJSf8AexJz+Ir5+1Twr8KLW/a6+Jfxe1LxVfg5dBdtMSf+A+Y3/jwqk3xA+BHh9hH4X+GsmrTr9yW8jAz/AN/S7f8AjtejHKJtWqVXbstF/XyMXiktor56n0Xcftn/AAy0+H+z/h/4E8Ra0w4SKzs47SI/QAlv/HK848EXHizxr+0p4p+KGs+Db3w3a6rZpHFb3LFjuXylABIUtxGSTtAGa4iH4wfFXUYfI8G+AbLR7Y8KwtmIA+rbE/SoJdD+NvinMmt+PPsEb/eht7grj/gMIUfmaVOpluXScvaLm9bv7v8AgGFTEyqWUmej/sbL/oHjv/sIW/8A6DLX1AVNeH/s4+D7PwJ4e1y1W9mvbm7uIpZ5mUIOFYAKuTxyeScnNe4LPA3SQA/7XFeZLOsFXqyUKq+en52POnTd72E2mjaamADfdIP0pdhrqU09UzLlOCBozXkD/Gu7MZEfh2APjgtcsQPqNtczqfxN8YajuVdSFlGf4LNBH/48ct+tfz8qE3uZzzOhFaan0DcXEFrEZLqeKBB/HK4Qfma4zxF4l+H90qpqOtwySxZ2taFpGXPUfKCK8Hubm5vJjLeXE1xIf4pnLn9aj5xgVtTouD5k9Tjnm8vsR+87vVPEnhmLI0mXUrk9vOgVB+e7P6VgTeMLqLJt9IDe5n/oBWEKOpxXowxlSO7v6nO8zrvr+BDq2uxaoCup+FdKm97iEsf++uD+tcfqOg6Ff/6nS47E+ltI5X/vlyRXd29tcXUvlW0DzP8A3UGfzratvAsl1h9QMMA/uoNz/pwK9GjxJVwm03H0b/IuGMrz2ueQ2On+INCk83w54nv9PYcgRTPF/wCgnH6VV8QDxr4luYp9aH9r3UY2i7SNDMw9HdQC+O27JHrXvS+AtCjUFBNvH8TsHH5Himy+FLhBi3uYnXsrLs/lxXs4fxDrR0ck/wDErfkd9PEVV8TPGfC+nfEbw+JZPD0seiSTjEl0PLWfb/dD4ZlHsMe9bp8AT67KLnxZ471C7lJyysryf+PSMR+lelQ+FZzjz7uNB6RqWP8AStCHwzp0ZBlM0x/2mwPyFY4vxBxMtISS/wAK/V3NfrMjjNK+GHgKCNcWrag473FwWB/4CuB+ldvpHhWC1ATQ/D0cI9ba1C/+PY/rVyDT7G1YNb2kMbDowXn8+tbtp4g1e1wiXjyIOiS/OP15r5zE8WV8R8bb9X+hSxK6ojt/Beu3WGljit/eaTJ/IZrXtfAKKQ15qTsf7sCY/U/4VVPxT0WynFvqisJM4ZrT94F+o7fma6nSvEmg62gOl6rbXDH/AJZh9rj6qcH9K4J5jiJq60Xoawr05u0Zal7RbODQbd4bANhyGcynczEcda2k1Yf8tIfxU1lng4Ix9aAcVy/WKjd27nQpNG2upWp/idT7r/hUg1G3I/4+SPzrBzRurWOMqR2K9oz5KorV/wCEb1v/AJ8G/wC+1/xo/wCEb1v/AJ8G/wC+1/xrX21P+ZfefF+yn/K/uMqlBrU/4RvW/wDnwb/vtf8AGrNj4U1Ge5AvE+zQjlmyGJ9gB/Wk69NK/MhqjN6WMe2tri8uRBbQtLIf4VH6n0rq9O8IRoBLqcvmN18mM4UfU9/wrfsrG00+2ENpCI17nqWPqT3qzmvPq4yUtIaI7qWFjHWWrI4IILaERW8KRIP4UGBUmaM0mea4m76nWLmjNNLBVLMQAOpJxWXd+ItJtMqboTOP4IRu/Xp+tVGEpaRVxSko6yZrZpryJHGXd1RR1ZjgCuOvPGVzJlbG2SEf35Pnb8un86wLq9u72Tfd3Mkx9GPA+g6Cuungpy+LQ5Z4yK+HU7S+8V6dbZS33XUn+xwo/wCBf4VzGoeINS1DKNN5MR/5ZxcA/U9TWXRXbTw0KeqWpx1MROe7CgEhgwOCOhHUUUV0GB0Gm+OPFekgJZ65cmMdIpz5y/k2a6my+M2uxALf6XYXQ7shaFv6j9K815o5qHTi90dEMVWh8Mmexx/GuwKDzfD10G7hLhCP1FP/AOF1aZ/0AL3/AL/p/hXjHPvRz71HsIdjb+0q/f8ABH//2Q==" alt="" width="160" height="160"></div><div class="brand-t"><b>ทุ่งพระวาจา</b><span>read the whole Bible in one year</span></div></div>
     <div style="display:flex;align-items:center;gap:10px"><button type="button" class="helpbtn" data-open="cardFaq" aria-label="วิธีใช้และความเป็นส่วนตัว">?<span>วิธีใช้</span></button><div class="seal" aria-hidden="true">73<br>books</div></div>
@@ -509,11 +611,13 @@ h3{font-size:1.15rem;line-height:1.45}
   <nav class="tabs" role="tablist">
     <button role="tab" id="tab-today" aria-selected="true" data-v="today">วันนี้</button>
     <button role="tab" id="tab-pray" aria-selected="false" data-v="pray">ภาวนา</button>
-    <button role="tab" id="tab-cate" aria-selected="false" data-v="cate">บทภาวนา<wbr>ของคริสตชน</button>
+    <button role="tab" id="tab-cate" aria-selected="false" data-v="cate"><span class="nw">บทภาวนา</span><wbr><span class="nw">ของคริสตชน</span></button>
+    <button role="tab" id="tab-journal" aria-selected="false" data-v="journal">บันทึกใจ</button>
     <button role="tab" id="tab-plan" aria-selected="false" data-v="plan">แผน 1 ปี</button>
     <button role="tab" id="tab-books" aria-selected="false" data-v="books">73 เล่ม</button>
     <button role="tab" id="tab-hist" aria-selected="false" data-v="hist">ประวัติ</button>
   </nav>
+  </div>
 
   <!-- TODAY -->
   <section id="v-today" style="display:flex;flex-direction:column;gap:18px">
@@ -607,6 +711,14 @@ h3{font-size:1.15rem;line-height:1.45}
         <span class="pic" id="picKnot"></span>
         <span class="label"><b>แม่พระแก้ปม</b><span class="st" id="stKnot">นพวาร 9 วัน</span></span>
       </button>
+      <button type="button" class="frame" data-open="cardSheart" aria-label="เปิดสายประคำพระหฤทัยพระเยซูเจ้า">
+        <span class="pic" id="picSheart"></span>
+        <span class="label"><b><span class="nw">พระหฤทัย</span><wbr><span class="nw">พระเยซูเจ้า</span></b><span class="st" id="stSheart">ลูกวางใจในพระองค์</span></span>
+      </button>
+      <button type="button" class="frame" data-open="cardJude" aria-label="เปิดนพวารนักบุญยูดา ธัดเดอัส">
+        <span class="pic" id="picJude"></span>
+        <span class="label"><b>นักบุญยูดา ธัดเดอัส</b><span class="st" id="stJude">นพวาร 9 วัน</span></span>
+      </button>
     </div>
 
     <div class="editbar">
@@ -679,12 +791,90 @@ h3{font-size:1.15rem;line-height:1.45}
         <dd>สายประคำพระเมตตาและการภาวนาบ่ายสามโมงมาจากบันทึกของนักบุญโฟสตีนา โควัลสกา (Diary ข้อ 476 และ 1320) ถ้อยคำไทยถอดความจากภาษาอังกฤษ · สายประคำ 7 ความทุกข์โศกเป็นธรรมเนียมของคณะผู้รับใช้พระนางมารีย์ (Servites) · บทภาวนาแม่พระนิจจานุเคราะห์ถอดความจากบทของนักบุญอัลฟอนซัส ลิกวอรี · นพวารแม่พระแก้ปมเรียบเรียงขึ้นใหม่สำหรับแอปนี้ อ้างถึงข้อเขียนของนักบุญอีเรเนอัส (ต่อต้านลัทธินอกรีต เล่ม 3 บทที่ 22) และภาพวาดของโยฮันน์ เกออร์ก ชมิดท์เนอร์ ที่เมืองเอาก์สบวร์ก ราว ค.ศ. 1700</dd>
         <dt>ภาวนาเช้าและก่อนนอน</dt>
         <dd>ภาวนายามเช้าแปลจาก Morning Offering ของ Apostleship of Prayer · ภาวนาก่อนนอนแปลจากบทภาวนาค่ำของพระศาสนจักร (Compline) และสดุดี 31:5</dd>
+        <dt>พระหฤทัยพระเยซูเจ้า · นักบุญยูดา ธัดเดอัส</dt>
+        <dd>สายประคำพระหฤทัยเรียบเรียงขึ้นใหม่ตามแบบที่สวดกันทั่วไป ยังไม่ได้ตรวจกับหนังสือสวดภาษาไทย · ธรรมเนียมศุกร์ต้นเดือนมาจากการสำแดงของพระเยซูเจ้าแก่นักบุญมาร์กาเร็ต มารีย์ อาลาก็อก ที่ปาเรย์-เลอ-โมนียาล ค.ศ. 1673–1675 · บทภาวนาต่อนักบุญยูดาแปลและเรียบเรียงจากบทภาษาอังกฤษที่สวดกันทั่วไป ข้อรำพึง 9 วันเรียบเรียงขึ้นใหม่ อ้างจดหมายของนักบุญยูดาและพระวรสาร</dd>
+        <dt>บันทึกใจ</dt>
+        <dd>ข้อรำพึงนำ แผนเข้าเงียบ 3 วันและ 7 วัน และคำถามชวนเขียนไดอารี่ เรียบเรียงขึ้นสำหรับแอปนี้ ไม่ใช่หลักสูตรเข้าเงียบของคณะใด ข้อพระคัมภีร์เป็นการถอดความ · เสียงระฆังสร้างด้วยโค้ดในเครื่อง ไม่ได้ใช้ไฟล์เสียงจากที่อื่น</dd>
         <dt>ฟอนต์และภาพ</dt>
         <dd>ฟอนต์ Sriracha โดย Cadson Demak, Instrument Serif โดย Rodrigo Fuenzalida และ Jordan Egstad, Courier Prime โดย Alan Dague-Greene ใช้ผ่าน Google Fonts ภายใต้ SIL Open Font License · ภาพประกอบ ตราสัญลักษณ์นักบุญ และภาพทุ่งหญ้า วาดขึ้นด้วยโค้ดสำหรับแอปนี้ ไม่ได้นำภาพจากที่อื่นมาใช้</dd>
         <dt>ถ้าพบจุดที่ไม่ตรงกับหนังสือสวด</dt>
         <dd>บทที่มีหมายเหตุว่าแปลหรือเรียบเรียงใหม่ แก้ให้ตรงกับหนังสือสวดที่ใช้อยู่ได้ด้วยปุ่ม “✎ แก้ไขถ้อยคำบทสวด” ในแท็บภาวนา</dd>
       </dl>
     </article>
+  </section>
+
+  <!-- JOURNAL: count blessings, silent prayer, diary -->
+  <section id="v-journal" hidden style="display:flex;flex-direction:column;gap:14px">
+    <div class="sec-h"><h2>บันทึกใจ</h2><span class="note">นับพระพร · เข้าเงียบ · ไดอารี่</span></div>
+    <div class="seg" id="jSeg"><button type="button" data-j="bless" aria-pressed="true">นับพระพร</button><button type="button" data-j="silent" aria-pressed="false">เข้าเงียบ</button><button type="button" data-j="diary" aria-pressed="false">ไดอารี่</button></div>
+
+    <div class="jpanel" id="jBless">
+      <article class="card cream">
+        <div class="eyebrow"><span>นับพระพร</span><span class="typehead">count your blessings</span></div>
+        <div class="stats" id="blStats"></div>
+        <div class="bl-today" id="blToday"></div>
+        <label for="blText" class="note" style="font-size:.88rem">วันนี้อยากขอบพระคุณพระเจ้าเรื่องอะไร เรื่องเล็ก ๆ ก็นับได้</label>
+        <textarea id="blText" placeholder="ขอบพระคุณพระเจ้าสำหรับ…"></textarea>
+        <button class="pillbtn" type="button" id="blSave">บันทึกพระพร</button>
+      </article>
+      <article class="card">
+        <div class="eyebrow"><span>พระพรที่บันทึกไว้</span><span class="typehead" id="blCount"></span></div>
+        <div class="entries" id="blList"></div>
+      </article>
+      <article class="card sky">
+        <div class="eyebrow"><span>คำภาวนาที่ได้รับคำตอบแล้ว</span><span class="typehead">answered</span></div>
+        <div class="note" style="font-size:.85rem">ดึงมาจาก "คำภาวนาส่วนตัว" ในแท็บภาวนา ข้อที่กด "ได้รับคำตอบแล้ว" จะมาอยู่ที่นี่และนับรวมเป็นพระพรด้วย</div>
+        <div class="entries" id="blAns"></div>
+        <button class="linkbtn" type="button" id="blGoPray" style="align-self:flex-start">ไปที่คำภาวนาส่วนตัว →</button>
+      </article>
+    </div>
+
+    <div class="jpanel" id="jSilent" hidden>
+      <article class="card sky">
+        <div class="eyebrow"><span>ภาวนาเงียบ</span><span class="typehead">silent prayer</span></div>
+        <div class="silclock" id="silClock" aria-live="off">10:00</div>
+        <div class="note sil-state" id="silState" aria-live="polite"></div>
+        <div class="presets" id="silPresets"><button type="button" data-min="5">5 นาที</button><button type="button" data-min="10">10 นาที</button><button type="button" data-min="15">15 นาที</button><button type="button" data-min="20">20 นาที</button><button type="button" data-min="30">30 นาที</button></div>
+        <div class="cbtns"><button class="pillbtn big" type="button" id="silGo">เริ่มภาวนาเงียบ</button></div>
+        <div class="cbtns"><button class="linkbtn" type="button" id="silStop" hidden>หยุดและบันทึกเวลา</button></div>
+        <div class="note" id="silTotal" style="text-align:center"></div>
+        <details>
+          <summary>วิธีภาวนาเงียบ</summary>
+          <ol class="exam" style="margin-top:8px">
+            <li>นั่งในท่าที่สบาย ปิดเสียงโทรศัพท์ หายใจช้า ๆ สักครู่</li>
+            <li>ระลึกว่าพระเจ้าประทับอยู่ตรงนี้ และกำลังมองเราด้วยความรัก</li>
+            <li>อ่านข้อรำพึงนำช้า ๆ หยุดที่คำที่สะดุดใจ</li>
+            <li>กดเริ่ม แล้วอยู่เงียบ ๆ กับพระองค์ ถ้าใจลอย ค่อย ๆ กลับมาที่คำนั้นใหม่</li>
+            <li>เมื่อระฆังดัง ปิดด้วยบทข้าแต่พระบิดา 1 จบ</li>
+          </ol>
+        </details>
+      </article>
+      <article class="card cream">
+        <div class="eyebrow"><span id="silMedHead">ข้อรำพึงนำวันนี้</span><span class="typehead">reflection</span></div>
+        <div class="pass" id="silMed"></div>
+        <button class="linkbtn" type="button" id="silNext" style="align-self:flex-start">ข้อรำพึงอื่น →</button>
+      </article>
+      <article class="card">
+        <div class="eyebrow"><span>เข้าเงียบหลายวัน</span><span class="typehead">retreat</span></div>
+        <div id="retBox" style="display:flex;flex-direction:column;gap:10px"></div>
+      </article>
+    </div>
+
+    <div class="jpanel" id="jDiary" hidden>
+      <article class="card cream">
+        <div class="eyebrow"><span>ไดอารี่</span><span class="typehead" id="dyDate"></span></div>
+        <div class="dy-prompt" id="dyPrompt"></div>
+        <div class="moods" id="dyMoods"></div>
+        <textarea id="dyText" placeholder="วันนี้เป็นอย่างไรบ้าง…" style="min-height:140px"></textarea>
+        <button class="pillbtn" type="button" id="dySave">บันทึกไดอารี่</button>
+      </article>
+      <article class="card">
+        <div class="eyebrow"><span>บันทึกที่ผ่านมา</span><span class="typehead" id="dyCount"></span></div>
+        <div class="entries" id="dyList"></div>
+      </article>
+    </div>
+
+    <p class="note">ทุกอย่างในแท็บนี้เก็บไว้ในเครื่องนี้เท่านั้น ไม่มีใครเห็น และกันหายได้ด้วยการสำรองข้อมูลในแท็บประวัติ · ข้อรำพึงนำ แผนเข้าเงียบ และคำถามชวนเขียน เรียบเรียงขึ้นสำหรับแอปนี้ ข้อพระคัมภีร์เป็นการถอดความ</p>
   </section>
 
   <!-- PLAN -->
@@ -1000,6 +1190,76 @@ h3{font-size:1.15rem;line-height:1.45}
           <div class="ptexts">
             <p><b>บทภาวนา</b><br>ข้าแต่พระแม่มารีย์ พระมารดาผู้ไม่เคยปฏิเสธลูกที่มาขอความช่วยเหลือ พระหัตถ์ของพระแม่ไม่เคยหยุดทำงานเพื่อลูกที่พระแม่รัก โปรดทอดพระเนตรมายังปมต่าง ๆ ที่รัดรึงชีวิตของลูก พระแม่ทรงทราบดีว่าปมเหล่านี้ทำให้ลูกเจ็บปวดและอ่อนแรงเพียงใด ลูกขอมอบริบบิ้นแห่งชีวิตของลูกไว้ในพระหัตถ์ของพระแม่ เพราะในพระหัตถ์ของพระแม่ไม่มีปมใดที่แก้ไม่ได้ โปรดรับปมนี้ไว้ และโปรดวอนขอพระเยซูเจ้า พระบุตรของพระแม่ ให้ปมนี้คลายออกตามพระประสงค์ของพระเจ้า เพื่อพระสิริรุ่งโรจน์ของพระองค์ ลูกวางใจในพระแม่ ข้าแต่แม่พระแก้ปม โปรดภาวนาเพื่อลูกเถิด อาแมน</p>
             <p class="note" style="margin:0">บทภาวนาและข้อรำพึงทั้ง 9 วันเรียบเรียงใหม่สำหรับแอปนี้ ตามแนวของนพวารแม่พระแก้ปม ไม่ใช่ถ้อยคำฉบับทางการ ถ้ามีหนังสือนพวารที่ใช้อยู่ แก้ถ้อยคำให้ตรงได้ด้วยปุ่ม "✎ แก้ไขถ้อยคำบทสวด"</p>
+          </div>
+        </details>
+      </article>
+      <article class="card sky prayer" id="cardSheart" hidden>
+        <div class="eyebrow"><span>พระหฤทัยพระเยซูเจ้า</span><span class="typehead">Sacred Heart</span></div>
+        <h3>สายประคำพระหฤทัย</h3>
+        <div class="pass" id="shNote"></div>
+        <div class="ptexts">
+          <p><b>บทเริ่ม · มอบตนแด่พระหฤทัย</b><br>ข้าแต่พระหฤทัยศักดิ์สิทธิ์ยิ่งของพระเยซูเจ้า ลูกขอมอบถวายตัวลูก ชีวิต การงาน ความทุกข์ และความยินดีทั้งหมดของวันนี้แด่พระองค์ ขอให้ใจของลูกเป็นของพระองค์ทั้งสิ้น และขอให้ลูกรักพระองค์มากขึ้นทุกวัน อาแมน</p>
+          <p><b>เม็ดใหญ่</b><br>ข้าแต่พระหฤทัยศักดิ์สิทธิ์ของพระเยซูเจ้า ผู้ทรงร้อนรนด้วยความรักต่อเรา โปรดจุดไฟแห่งความรักต่อพระองค์ในใจของเราด้วยเถิด</p>
+          <p><b>เม็ดเล็ก</b><br>พระหฤทัยศักดิ์สิทธิ์ของพระเยซูเจ้า ลูกวางใจในพระองค์</p>
+          <p><b>บทปิด (3 ครั้ง)</b><br>ข้าแต่พระเยซูเจ้า ผู้ทรงมีพระทัยอ่อนโยนและสุภาพถ่อมตน โปรดทำให้ใจของลูกเป็นเหมือนพระทัยของพระองค์เถิด</p>
+        </div>
+        <div class="typehead">ข้อรำพึง 5 ทศ</div>
+        <ol class="myst" id="shList"></ol>
+        <div class="counter">
+          <div class="beads" id="shBeads" aria-hidden="true"></div>
+          <div class="cnow" id="shNow" aria-live="polite"></div>
+          <div class="chint" id="shHint"></div>
+          <div class="cbtns"><button class="pillbtn big" type="button" id="shPlus">ลูกวางใจในพระองค์ +1</button></div>
+          <div class="cbtns"><button class="linkbtn" type="button" id="shMinus">ย้อน 1 เม็ด</button><button class="linkbtn" type="button" id="shReset">เริ่มใหม่</button></div>
+        </div>
+        <details>
+          <summary>ลำดับการสวด</summary>
+          <ol class="exam" style="margin-top:8px">
+            <li>เครื่องหมายกางเขน แล้วสวดบทเริ่ม · มอบตนแด่พระหฤทัย</li>
+            <li>ข้าแต่พระบิดา วันทามารีย์ และพระสิริรุ่งโรจน์ อย่างละ 1 จบ</li>
+            <li>แต่ละทศ: อ่านข้อรำพึงของทศนั้น สวดเม็ดใหญ่ 1 ครั้ง แล้วเม็ดเล็ก 10 ครั้ง ปิดทศด้วยพระสิริรุ่งโรจน์</li>
+            <li>ครบ 5 ทศ ปิดด้วยบทปิด 3 ครั้ง และเครื่องหมายกางเขน</li>
+          </ol>
+        </details>
+        <details>
+          <summary>ศุกร์ต้นเดือนและเดือนพระหฤทัย</summary>
+          <div class="ptexts">
+            <div class="note" style="font-size:.88rem">ความศรัทธาต่อพระหฤทัยแพร่หลายหลังพระเยซูเจ้าทรงสำแดงพระองค์แก่นักบุญมาร์กาเร็ต มารีย์ อาลาก็อก ที่เมืองปาเรย์-เลอ-โมนียาล ประเทศฝรั่งเศส ระหว่าง ค.ศ. 1673–1675 จากนั้นจึงเกิดธรรมเนียมร่วมมิสซาและรับศีลมหาสนิทในวันศุกร์ต้นเดือน 9 เดือนติดกัน เพื่อถวายแด่พระหฤทัย พระศาสนจักรฉลองสมโภชพระหฤทัยในวันศุกร์หลังสมโภชพระวรกายและพระโลหิตพระคริสตเจ้า และนิยมถือเดือนมิถุนายนเป็นเดือนพระหฤทัย</div>
+          </div>
+        </details>
+        <p class="note" style="margin:0">บทสวดในการ์ดนี้เรียบเรียงขึ้นใหม่ตามแบบสายประคำพระหฤทัยที่สวดกันทั่วไป ยังไม่ได้ตรวจกับหนังสือสวดภาษาไทย ข้อพระวาจาเป็นการถอดความ แตะ "✎ แก้ไขถ้อยคำบทสวด" เพื่อแก้ให้ตรงกับเล่มที่ใช้ได้</p>
+        <button class="pillbtn" id="btnSheart" type="button"></button>
+      </article>
+      <article class="card sky prayer" id="cardJude" hidden>
+        <div class="eyebrow"><span>นักบุญยูดา ธัดเดอัส · อัครสาวก</span><span class="typehead">St. Jude Thaddeus</span></div>
+        <h3>นพวารนักบุญยูดา ธัดเดอัส</h3>
+        <div class="note" style="font-size:.88rem">นักบุญยูดา ธัดเดอัส เป็นหนึ่งในอัครสาวกสิบสององค์ คนละคนกับยูดาส อิสคาริโอท ผู้ทรยศ ท่านเป็นผู้เขียนจดหมายของนักบุญยูดาในพันธสัญญาใหม่ ผู้คนวอนขอท่านในเรื่องที่ดูสิ้นหวังหรือไม่มีทางออก พระศาสนจักรฉลองท่านพร้อมนักบุญซีโมนในวันที่ 28 ตุลาคม</div>
+        <label for="judeIntent" class="note" style="font-size:.85rem">เรื่องที่ฉันวอนขอผ่านนักบุญยูดา · เก็บไว้ในเครื่องนี้เท่านั้น</label>
+        <textarea id="judeIntent" placeholder="เช่น เรื่องที่ดูไม่มีทางออก งาน สุขภาพของคนที่รัก…"></textarea>
+        <div class="counter">
+          <div class="typehead">นพวาร 9 วัน</div>
+          <div class="beads" id="judeBeads" aria-hidden="true"></div>
+          <div class="cnow" id="judeNow" aria-live="polite"></div>
+          <div class="pass" id="judeMed" style="text-align:left;width:100%;box-sizing:border-box"></div>
+          <div class="cbtns"><button class="pillbtn big" type="button" id="judeBtn"></button></div>
+          <div class="cbtns"><button class="linkbtn" type="button" id="judeReset">เริ่มนับใหม่</button></div>
+          <div class="note" id="judeDoneNote"></div>
+        </div>
+        <details>
+          <summary>ลำดับการสวดนพวาร</summary>
+          <ol class="exam" style="margin-top:8px">
+            <li>เครื่องหมายกางเขน</li>
+            <li>อ่านข้อรำพึงของวันนั้น แล้วนิ่งเงียบสักครู่</li>
+            <li>สวดบทภาวนาต่อนักบุญยูดา และกล่าวเจตนาของเรา</li>
+            <li>ข้าแต่พระบิดา วันทามารีย์ และพระสิริรุ่งโรจน์ อย่างละ 1 จบ</li>
+            <li>ปิดด้วยเครื่องหมายกางเขน</li>
+          </ol>
+        </details>
+        <details>
+          <summary>บทภาวนาต่อนักบุญยูดา</summary>
+          <div class="ptexts">
+            <p><b>บทภาวนา</b><br>ข้าแต่นักบุญยูดา อัครสาวกผู้ศักดิ์สิทธิ์ ผู้รับใช้และมิตรที่ซื่อสัตย์ของพระเยซูเจ้า พระศาสนจักรให้เกียรติและวอนขอท่านในฐานะผู้อุปถัมภ์ของผู้ที่ตกอยู่ในความยากลำบาก และในเรื่องที่ดูเหมือนสิ้นหวัง โปรดภาวนาเพื่อลูกผู้กำลังทุกข์ใจ โปรดช่วยให้ลูกได้รับความช่วยเหลือและความบรรเทาจากพระเจ้า ในความจำเป็น ความทุกข์ยาก และความยากลำบากของลูก โดยเฉพาะเรื่องนี้ (กล่าวเจตนา) เพื่อลูกจะได้สรรเสริญพระเจ้าร่วมกับท่านและผู้ศักดิ์สิทธิ์ทั้งหลายตลอดนิรันดร ลูกจะระลึกถึงพระคุณนี้เสมอ และจะชวนผู้อื่นให้วางใจในพระเจ้าด้วย อาแมน</p>
+            <p class="note" style="margin:0">แปลและเรียบเรียงจากบทภาวนาต่อนักบุญยูดาฉบับภาษาอังกฤษที่สวดกันทั่วไป ข้อรำพึงทั้ง 9 วันเรียบเรียงขึ้นใหม่สำหรับแอปนี้ ยังไม่ได้ตรวจกับหนังสือสวดภาษาไทย</p>
           </div>
         </details>
       </article>
@@ -1398,7 +1658,7 @@ let lastFrame=null;
 function openSheet(id,from){
   const card=document.getElementById(id);lastFrame=from||null;
   slot.appendChild(card);card.hidden=false;
-  document.getElementById("sheetTitle").textContent={cardMary:"Holy Rosary",cardFaq:"วิธีใช้ · Help",cardMercy:"Divine Mercy · 3 PM",cardSorrow:"Seven Sorrows",cardPerp:"Perpetual Help",cardLegion:"Legion of Mary",cardKnot:"Undoer of Knots"}[id]||"";
+  document.getElementById("sheetTitle").textContent={cardMary:"Holy Rosary",cardFaq:"วิธีใช้ · Help",cardMercy:"Divine Mercy · 3 PM",cardSorrow:"Seven Sorrows",cardPerp:"Perpetual Help",cardLegion:"Legion of Mary",cardKnot:"Undoer of Knots",cardSheart:"Sacred Heart",cardJude:"St. Jude"}[id]||"";
   sheet.hidden=false;document.body.style.overflow="hidden";
   sheet.querySelector(".sheet-top [data-close]").focus();
 }
@@ -1429,6 +1689,7 @@ function renderFrames(){
     f.classList.toggle("done",on);f.classList.toggle("now",!on&&h>=a&&h<b);
     const rn=key==="mary"?Math.floor(((S.ros||{})[k]||0)/50):0;
     document.getElementById(st).textContent=on?(rn>1?`✓ สวดแล้ว ${rn} สาย`:"✓ ภาวนาแล้ววันนี้"):(h>=a&&h<b?"ถึงเวลาแล้ว แตะเลย":idle)});
+  if(typeof renderNewFrames==="function")renderNewFrames();
 }
 
 document.getElementById("goPray").onclick=()=>showView("pray");
@@ -1491,7 +1752,8 @@ function renderAll(){renderToday();renderStats();renderPlan();renderBooks();rend
 // ---------- Tabs
 function showView(v){
   document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x.dataset.v===v));
-  ["today","pray","cate","plan","books","hist"].forEach(k=>document.getElementById("v-"+k).hidden=k!==v);
+  ["today","pray","cate","journal","plan","books","hist"].forEach(k=>document.getElementById("v-"+k).hidden=k!==v);
+  if(v==="journal")renderJournal();
   scrollTo({top:0});
   if(v==="today"){resize();paint(performance.now())}
   if(v==="plan"){const el=document.querySelector(".day.today");if(el)el.scrollIntoView({block:"center"})}
@@ -1728,6 +1990,113 @@ document.getElementById("picLegion").innerHTML=svgLegion();
 document.getElementById("picKnot").innerHTML=svgKnot();
 renderLegion();renderKnot();
 
+// ---------- Sacred Heart chaplet (5 decades, 50 beads) + St Jude Thaddeus (9-day novena)
+S.sheart=S.sheart||{};S.shc=S.shc||{};S.jude=S.jude||{};S.judeDone=S.judeDone||[];
+const SH_MED=[
+ ["พระหฤทัยที่ถูกแทงด้วยหอก","ทหารคนหนึ่งเอาหอกแทงสีข้างของพระองค์ ทันใดนั้นโลหิตและน้ำก็ไหลออกมา","ยอห์น 19:34"],
+ ["พระหฤทัยที่อ่อนโยนและถ่อมตน","จงเรียนจากเรา เพราะเรามีใจอ่อนโยนและถ่อมตน แล้วใจของท่านจะได้พักผ่อน","มัทธิว 11:29"],
+ ["พระหฤทัยที่ตามหาแกะที่หลงหาย","ผู้เลี้ยงทิ้งแกะเก้าสิบเก้าตัวไว้ แล้วออกตามหาตัวที่หลงจนพบ และแบกมันกลับบ้านด้วยความยินดี","ลูกา 15:4-5"],
+ ["พระหฤทัยที่รักจนถึงที่สุด","พระองค์ทรงรักศิษย์ของพระองค์ที่อยู่ในโลกนี้ และทรงรักเขาจนถึงที่สุด","ยอห์น 13:1"],
+ ["พระหฤทัยที่ประทานสันติสุข","สันติสุขจงอยู่กับท่านทั้งหลาย แล้วพระองค์ทรงให้ศิษย์ดูพระหัตถ์และสีข้างของพระองค์","ยอห์น 20:19-20"]];
+const isFirstFri=d=>d.getDay()===5&&d.getDate()<=7;
+function nextFirstFri(d){let x=addD(d,1);while(!isFirstFri(x))x=addD(x,1);return x}
+function renderSheart(){
+  const td=today(),k=dkey(td),c=S.shc[k]||0,fin=c>=50,dec=Math.min(4,Math.floor(c/10)),inDec=c%10;
+  document.getElementById("shBeads").innerHTML=beadsHTML(c);
+  document.getElementById("shNow").textContent=fin?"ครบ 5 ทศแล้ว":`ทศ${ordinal[dec]} · ${inDec}/10`;
+  document.getElementById("shHint").textContent=fin?"ปิดด้วยบทปิด 3 ครั้ง":inDec===0?"อ่านข้อรำพึง สวดเม็ดใหญ่ แล้วค่อยนับเม็ดเล็ก":"";
+  document.getElementById("shPlus").disabled=fin;
+  document.getElementById("shList").innerHTML=SH_MED.map((m,i)=>`<li class="${fin||i<dec?"past":i===dec?"cur":""}"><b>${m[0]}</b><small>${m[2]}</small><span>${m[1]}</span></li>`).join("");
+  const L=litYear(td.getFullYear()),feast=addD(L.E,68),nf=nextFirstFri(td);
+  const note=dkey(feast)===k?["วันนี้สมโภชพระหฤทัยศักดิ์สิทธิ์ยิ่งของพระเยซูเจ้า","วันฉลองใหญ่ของพระหฤทัย ถ้าไปวัดได้ ร่วมมิสซาวันนี้ด้วยนะ"]
+    :isFirstFri(td)?["วันนี้วันศุกร์ต้นเดือน","ธรรมเนียมถวายแด่พระหฤทัย: ร่วมมิสซาและรับศีลมหาสนิทในวันศุกร์ต้นเดือน 9 เดือนติดกัน"]
+    :td.getMonth()===5?["เดือนมิถุนายน เดือนพระหฤทัย",`ศุกร์ต้นเดือนถัดไป: ${dLong(nf)}`]
+    :["ศุกร์ต้นเดือนถัดไป",`${dLong(nf)} · สมโภชพระหฤทัยปีนี้ ${dLong(feast)}`];
+  document.getElementById("shNote").innerHTML=`<b class="pass-t">${note[0]}</b><div class="pass-q" style="font-size:.9rem">${note[1]}</div>`;
+  const b=document.getElementById("btnSheart"),on=!!S.sheart[k];b.className="pillbtn"+(on?" on":"");b.textContent=on?"✓ ภาวนาต่อพระหฤทัยแล้ววันนี้":"ภาวนาแล้ว แตะเพื่อบันทึก";
+}
+function shBump(d){const k=dkey(today());const c=Math.max(0,Math.min(50,(S.shc[k]||0)+d));S.shc[k]=c;if(c>=50)S.sheart[k]=true;save();renderSheart();renderFrames();if(d>0&&navigator.vibrate)try{navigator.vibrate(c%10===0?60:12)}catch(e){}}
+document.getElementById("shPlus").onclick=()=>shBump(1);
+document.getElementById("shMinus").onclick=()=>shBump(-1);
+document.getElementById("shReset").onclick=()=>{S.shc[dkey(today())]=0;save();renderSheart()};
+document.getElementById("btnSheart").onclick=()=>{const k=dkey(today());S.sheart[k]=!S.sheart[k];save();renderSheart();renderFrames()};
+
+const JUDE_MED=[
+ ["ได้รับเลือกเป็นอัครสาวก","พระเยซูเจ้าทรงภาวนาตลอดคืน แล้วทรงเลือกอัครสาวกสิบสองคน หนึ่งในนั้นคือยูดา บุตรของยากอบ วันนี้ระลึกว่าพระองค์ก็ทรงรู้จักและเรียกชื่อเราเช่นกัน","ลูกา 6:12-16"],
+ ["คำถามของศิษย์","ในอาหารค่ำมื้อสุดท้าย ยูดา (ไม่ใช่ยูดาส อิสคาริโอท) ทูลถามพระเยซูเจ้าตรง ๆ พระองค์ทรงตอบว่า ผู้ที่รักพระองค์ พระบิดาและพระบุตรจะมาประทับอยู่กับเขา วันนี้ทูลถามพระองค์ในเรื่องที่ค้างอยู่ในใจได้เลย","ยอห์น 14:22-23"],
+ ["ยืนหยัดในความเชื่อ","ในจดหมายของท่าน นักบุญยูดาหนุนใจให้ยืนหยัดในความเชื่อที่ได้รับมา วันนี้ขอพระหรรษทานให้มั่นคงเมื่อความเชื่อถูกสั่นคลอน","ยูดา 1:3"],
+ ["อยู่ในความรักของพระเจ้า","จงก่อตัวขึ้นบนความเชื่อ ภาวนาในพระจิตเจ้า และรักษาตนไว้ในความรักของพระเจ้า วันนี้ลองภาวนาช้า ๆ ด้วยคำสั้น ๆ ว่า \"ลูกอยู่ในความรักของพระองค์\"","ยูดา 1:20-21"],
+ ["เมตตาผู้ที่ลังเลใจ","นักบุญยูดาสอนให้มีเมตตาต่อผู้ที่ยังลังเลใจ วันนี้ภาวนาเพื่อคนที่กำลังสงสัยหรือห่างจากพระเจ้า และอ่อนโยนกับความสงสัยในใจของเราเองด้วย","ยูดา 1:22-23"],
+ ["ผู้ทรงพิทักษ์เราไม่ให้ล้ม","พระเจ้าทรงสามารถพิทักษ์เราไม่ให้ล้ม และนำเราไปอยู่ต่อหน้าพระองค์ด้วยความยินดี วันนี้มอบสิ่งที่ทำให้หวั่นไหวไว้ในพระหัตถ์ของพระองค์","ยูดา 1:24-25"],
+ ["ผู้ประกาศข่าวดี","ธรรมประเพณีเล่าว่านักบุญยูดาออกไปประกาศข่าวดีในดินแดนไกล และยอมสละชีวิตเพื่อพระคริสต์ วันนี้ภาวนาเพื่อผู้ที่ยังไม่รู้จักพระองค์","ธรรมประเพณีของพระศาสนจักร"],
+ ["เรื่องที่ดูสิ้นหวัง","ผู้คนวอนขอนักบุญยูดาในเรื่องที่ดูไม่มีทางออก วันนี้วางเรื่องที่หนักที่สุดในใจไว้ต่อหน้าพระเจ้า เพราะสำหรับพระเจ้าไม่มีสิ่งใดที่เป็นไปไม่ได้","ลูกา 1:37"],
+ ["ขอบพระคุณ","วันสุดท้ายของนพวาร ขอบพระคุณพระเจ้าสำหรับพระพรทั้งที่เห็นแล้วและที่ยังมองไม่เห็น และตั้งใจจะเล่าถึงความดีของพระองค์ให้ผู้อื่นฟัง","สดุดี 107:1"]];
+function judeState(){const td=today(),k=dkey(td),N=S.judeNov;if(!N)return{active:false,n:0,todayDone:false};
+  const st=k2d(N.start),n=Object.entries(S.jude).filter(([a,v])=>v&&k2d(a)>=st&&k2d(a)<=td).length;
+  return{active:true,n:Math.min(9,n),todayDone:!!S.jude[k],start:N.start}}
+function renderJude(){
+  const js=judeState(),fin=js.active&&js.n>=9;
+  document.getElementById("judeBeads").innerHTML=Array.from({length:9},(_,i)=>`<span class="bead${i<js.n?" on":""}"></span>`).join("");
+  document.getElementById("judeNow").textContent=!js.active?"ยังไม่ได้เริ่มนพวาร":fin?"ครบนพวาร 9 วันแล้ว":js.todayDone?`วันนี้สวดวันที่ ${js.n} แล้ว · พรุ่งนี้สวดวันที่ ${js.n+1}`:`วันนี้สวดวันที่ ${js.n+1}`;
+  const di=!js.active||(fin&&!js.todayDone)?0:Math.min(8,js.todayDone?js.n-1:js.n),m=JUDE_MED[di];
+  document.getElementById("judeMed").innerHTML=`<div class="pass-h"><span class="typehead">ข้อรำพึงวันที่ ${di+1}</span></div><b class="pass-t">${m[0]}</b><div class="pass-q">${m[1]}</div><span class="pass-ref">${m[2]}</span>`;
+  const b=document.getElementById("judeBtn");
+  b.textContent=!js.active||(fin&&!js.todayDone)?(fin?"เริ่มนพวารรอบใหม่ · สวดวันที่ 1 แล้ว":"เริ่มนพวารวันนี้ · สวดวันที่ 1 แล้ว"):js.todayDone?`✓ สวดวันที่ ${js.n} แล้ว · แตะเพื่อยกเลิก`:`สวดวันที่ ${js.n+1} แล้ว`;
+  b.classList.toggle("on",js.todayDone);
+  document.getElementById("judeReset").hidden=!js.active;
+  const nd=S.judeDone.length;document.getElementById("judeDoneNote").textContent=nd?`สวดนพวารครบ 9 วันมาแล้ว ${nd} รอบ`:"";
+  const ta=document.getElementById("judeIntent");if(document.activeElement!==ta)ta.value=S.judeIntent||"";
+}
+document.getElementById("judeBtn").onclick=()=>{
+  const k=dkey(today()),js=judeState();
+  if(!js.active||(js.n>=9&&!js.todayDone)){S.judeNov={start:k};S.jude[k]=true}
+  else if(js.todayDone){S.jude[k]=false;if(js.n<=1&&js.start===k)S.judeNov=null}
+  else S.jude[k]=true;
+  const a=judeState();if(a.active){const i=S.judeDone.indexOf(a.start);if(a.n>=9&&i<0)S.judeDone.push(a.start);if(a.n<9&&i>=0)S.judeDone.splice(i,1)}
+  save();renderJude();renderFrames();if(navigator.vibrate)try{navigator.vibrate(a.n>=9?[30,40,60]:20)}catch(e){}};
+let judeArm=false;
+document.getElementById("judeReset").onclick=e=>{const b=e.currentTarget;
+  if(!judeArm){judeArm=true;b.textContent="แตะอีกครั้งเพื่อเริ่มนับใหม่";setTimeout(()=>{judeArm=false;b.textContent="เริ่มนับใหม่"},3000);return}
+  judeArm=false;b.textContent="เริ่มนับใหม่";S.judeNov=null;save();renderJude();renderFrames()};
+document.getElementById("judeIntent").addEventListener("input",e=>{S.judeIntent=e.target.value;save()});
+function renderNewFrames(){
+  if(!S.jude||!document.getElementById("stJude"))return;
+  const td=today(),k=dkey(td),ff=isFirstFri(td);
+  const fs=document.querySelector('[data-open="cardSheart"]'),on=!!S.sheart[k];
+  fs.classList.toggle("done",on);fs.classList.toggle("now",!on&&ff);
+  document.getElementById("stSheart").textContent=on?"✓ ภาวนาแล้ววันนี้":ff?"ศุกร์ต้นเดือน แตะเลย":"ลูกวางใจในพระองค์";
+  const js=judeState(),fj=document.querySelector('[data-open="cardJude"]');
+  fj.classList.toggle("done",js.todayDone);fj.classList.toggle("now",js.active&&js.n<9&&!js.todayDone);
+  document.getElementById("stJude").textContent=!js.active?"นพวาร 9 วัน":js.todayDone?`✓ วันที่ ${js.n}/9 แล้ว`:js.n>=9?"ครบแล้ว · เริ่มรอบใหม่ได้":`นพวาร วันที่ ${js.n+1}/9`;
+}
+function svgSheart(){
+  const rays=Array.from({length:18},(_,i)=>{const a=i/18*Math.PI*2;return`<line x1="${(150+Math.cos(a)*92).toFixed(0)}" y1="${(206+Math.sin(a)*92).toFixed(0)}" x2="${(150+Math.cos(a)*140).toFixed(0)}" y2="${(206+Math.sin(a)*140).toFixed(0)}" stroke="#fff1a6" stroke-width="6" stroke-linecap="round" opacity=".8"/>`}).join("");
+  const thorns=Array.from({length:14},(_,i)=>{const a=i/14*Math.PI*2,x=150+Math.cos(a)*62,y=214+Math.sin(a)*13;return`<line x1="${x.toFixed(1)}" y1="${y.toFixed(1)}" x2="${(x+Math.cos(a)*9).toFixed(1)}" y2="${(y+Math.sin(a)*9-4).toFixed(1)}" stroke="#5b4a2e" stroke-width="2.5" stroke-linecap="round"/>`}).join("");
+  return`<svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ภาพพระหฤทัย หัวใจมีเปลวไฟ ไม้กางเขน และมงกุฎหนาม ท่ามกลางแสงรัศมี"><defs><linearGradient id="shg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d9a8"/><stop offset="1" stop-color="#fbeee0"/></linearGradient></defs>
+  <rect width="300" height="400" fill="url(#shg)"/>${rays}<circle cx="150" cy="206" r="88" fill="#fff6d8" opacity=".7"/>
+  <path d="M150 112C134 132 130 152 150 172C170 152 166 132 150 112Z" fill="#f3a83b"/><path d="M150 132C142 144 141 156 150 166C159 156 158 144 150 132Z" fill="#ffd56b"/>
+  <rect x="146" y="78" width="8" height="40" rx="2" fill="#b8943e"/><rect x="134" y="88" width="32" height="8" rx="2" fill="#b8943e"/>
+  <path d="M150 304C92 262 70 222 80 192C90 162 130 156 150 184C170 156 210 162 220 192C230 222 208 262 150 304Z" fill="#c8323c" stroke="#8f1f2a" stroke-width="3"/>
+  <path d="M112 198C110 184 122 176 132 180" fill="none" stroke="#f08a8f" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <ellipse cx="150" cy="214" rx="62" ry="13" fill="none" stroke="#6b5434" stroke-width="5"/>${thorns}
+  <path d="M164 246l10-14" stroke="#fff4f4" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#ffffff" opacity=".95"><ellipse cx="60" cy="394" rx="70" ry="26"/><ellipse cx="150" cy="402" rx="80" ry="24"/><ellipse cx="245" cy="390" rx="70" ry="28"/></g></svg>`}
+function svgJude(){
+  return`<svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="สัญลักษณ์นักบุญยูดา เปลวไฟเหนือเหรียญรูปไม้กางเขน กับไม้เท้า บนพื้นสีเขียว"><defs><linearGradient id="jdg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f8a68"/><stop offset="1" stop-color="#cfe8d2"/></linearGradient></defs>
+  <rect width="300" height="400" fill="url(#jdg)"/>
+  <circle cx="150" cy="210" r="104" fill="#fff6cc" opacity=".35"/>
+  <path d="M150 54C128 82 124 108 150 132C176 108 172 82 150 54Z" fill="#f3a83b"/><path d="M150 82C139 98 138 114 150 126C162 114 161 98 150 82Z" fill="#ffd56b"/>
+  <line x1="74" y1="352" x2="112" y2="150" stroke="#8a5a3c" stroke-width="9" stroke-linecap="round"/><circle cx="113" cy="146" r="10" fill="#8a5a3c"/>
+  <path d="M110 160L150 186L190 160" fill="none" stroke="#e2b84a" stroke-width="3"/>
+  <circle cx="150" cy="226" r="54" fill="#fffdf4" stroke="#e2b84a" stroke-width="8"/>
+  <circle cx="150" cy="226" r="42" fill="none" stroke="#c9b27a" stroke-width="2"/>
+  <rect x="145" y="198" width="10" height="56" rx="2" fill="#c8323c"/><rect x="128" y="214" width="44" height="10" rx="2" fill="#c8323c"/>
+  <path d="M0 330Q80 306 160 324T300 318V400H0Z" fill="#7fbf7a"/>
+  <g fill="#ffffff" opacity=".95"><ellipse cx="60" cy="398" rx="70" ry="22"/><ellipse cx="245" cy="396" rx="70" ry="24"/></g></svg>`}
+document.getElementById("picSheart").innerHTML=svgSheart();
+document.getElementById("picJude").innerHTML=svgJude();
+renderSheart();renderJude();renderFrames();
+
 // ---------- History calendar + backup
 const PLAN_END=new Date(2027,9,31);
 let calY=today().getFullYear(),calM=today().getMonth(),selKey=dkey(today());
@@ -1781,11 +2150,14 @@ function renderDay(){
     ${row("พลมารี · กาเตนา","","catena",!!S.catena[k])}
     ${row("พลมารี · เทสเซราครบชุด","","tessera",!!S.tessera[k])}
     ${row("แม่พระแก้ปม","นพวาร","knot",!!S.knot[k])}
+    ${row("พระหฤทัยพระเยซูเจ้า",(S.shc[k]||0)&&!S.sheart[k]?`นับไป ${S.shc[k]}/50 เม็ด`:"สายประคำพระหฤทัย","sheart",!!S.sheart[k])}
+    ${row("นักบุญยูดา ธัดเดอัส","นพวาร","jude",!!S.jude[k])}
   </div>
   <div class="dd-sub">ไปวัด</div>
   <div class="dd-list">
     ${row("ร่วมมิสซา",d.getDay()===0?"วันอาทิตย์":"","mass",!!S.mass[k])}
   </div>
+  ${(()=>{const bl=onDay(S.bless||[],k),dy=onDay(S.diary||[],k),sm=(S.silent||{})[k]||0;return bl||dy||sm?`<div class="dd-sub">บันทึกใจ</div><div class="note" style="font-size:.9rem;color:var(--ink)">${[bl?`นับพระพร ${bl} ข้อ`:"",sm?`ภาวนาเงียบ ${sm} นาที`:"",dy?`เขียนไดอารี่ ${dy} บันทึก`:""].filter(Boolean).join(" · ")}</div>`:""})()}
   <div class="read" style="padding-top:8px"><span class="k">คำภาวนาส่วนตัววันนี้ · ${ns.length} ข้อ</span></div>
   ${ns.length?`<div class="entries">${ns.map(e=>`<div class="entry${e.ans?" ans":""}"><p>${esc(e.t)}</p><div class="meta"><span>${String(new Date(e.d).getHours()).padStart(2,"0")}:${String(new Date(e.d).getMinutes()).padStart(2,"0")} น.${e.ans?" · ได้รับคำตอบแล้ว":""}</span></div></div>`).join("")}</div>`:'<p class="note" style="margin:0">วันนี้ไม่ได้เขียนไว้</p>'}`;
   box.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{const t=b.dataset.t;if(t==="read"){toggle(i)}else{S[t][k]=!S[t][k];save();renderPray()}renderCal();renderDay()});
@@ -1794,11 +2166,11 @@ function renderDay(){
 let sumMode="w",sumOff=0;
 function rangeOf(mode,off){const td=today();if(mode==="y")return[new Date(td.getFullYear()+off,0,1),new Date(td.getFullYear()+off,11,31)];if(mode==="w"){const s=new Date(td);s.setDate(td.getDate()-td.getDay()+7*off);const e=new Date(s);e.setDate(s.getDate()+6);return[s,e]}
   return[new Date(td.getFullYear(),td.getMonth()+off,1),new Date(td.getFullYear(),td.getMonth()+off+1,0)]}
-function statsOf(s,e){const td=today(),o={days:0,read:0,ch:0,ros:0,rosDays:0,pray:0,mercy:0,night:0,sorrow:0,perp:0,full:0,notes:0,catena:0,tessera:0,knot:0,mass:0,sunDays:0,sunMass:0};
+function statsOf(s,e){const td=today(),o={days:0,read:0,ch:0,ros:0,rosDays:0,pray:0,mercy:0,night:0,sorrow:0,perp:0,full:0,notes:0,catena:0,tessera:0,knot:0,mass:0,sunDays:0,sunMass:0,sheart:0,jude:0,silent:0,bless:0};const blMap={};(S.bless||[]).forEach(x=>{const a=dkey(new Date(x.d));blMap[a]=(blMap[a]||0)+1});
   for(let d=new Date(s);d<=e;d.setDate(d.getDate()+1)){if(d>td||d<START)continue;const k=dkey(d),i=dayIdxOf(d);o.days++;
     if(i>=0&&i<NDAYS&&S.done[i]){o.read++;o.ch+=DAYS[i].ot.length+DAYS[i].nt.length}
     const r=Math.max(Math.floor(((S.ros||{})[k]||0)/50),S.mary[k]?1:0);o.ros+=r;if(r)o.rosDays++;
-    ["pray","mercy","night","sorrow","perp","mass","tessera","knot"].forEach(x=>{if((S[x]||{})[k])o[x]++});
+    ["pray","mercy","night","sorrow","perp","mass","tessera","knot","sheart","jude"].forEach(x=>{if((S[x]||{})[k])o[x]++});o.silent+=(S.silent||{})[k]||0;o.bless+=blMap[k]||0;
     if((S.catena||{})[k]||(S.tessera||{})[k])o.catena++;
     if(d.getDay()===0){o.sunDays++;if(S.mass[k])o.sunMass++}
     if(scoreOf(d)===5)o.full++;o.notes+=notesOn(k).length}
@@ -1824,7 +2196,7 @@ function renderSum(){
       ws=new Date(ws);ws.setDate(ws.getDate()+7)}
     br=rows.length?`<div class="srows mrows">${rows.join("")}</div>`:""}
   document.getElementById("sumBreak").innerHTML=br;
-  const rows=[["ไปวัด ร่วมมิสซา",`${o.mass} ครั้ง${o.sunDays?` · วันอาทิตย์ ${o.sunMass}/${o.sunDays}`:""}`],["วันที่ครบ 5 อย่าง",`${o.full} วัน`],["อ่านพระคัมภีร์",`${o.ch} บท`],["สวดสายประคำ",`${o.rosDays} วัน · ${o.ros} สาย`],["ภาวนาเช้า",`${o.pray} วัน`],["พระเมตตา บ่ายสาม",`${o.mercy} วัน`],["ภาวนาก่อนนอน",`${o.night} วัน`],["แม่พระมหาทุกข์",`${o.sorrow} วัน`],["แม่พระนิจจานุเคราะห์",sumMode==="m"?`${o.perp} ครั้ง · ${o.perp?"✓ ครบเป้าเดือนละครั้ง":"ยังไม่ครบเป้าเดือนละครั้ง"}`:sumMode==="y"?`${o.perp} ครั้ง · ครบเป้า ${(()=>{let n=0,t=0;for(let m=0;m<12;m++){const a=new Date(s.getFullYear(),m,1);if(a<=td&&new Date(s.getFullYear(),m+1,0)>=START){t++;if(perpMonth(a))n++}}return n+"/"+t})()} เดือน`:`${o.perp} ครั้ง`],["พลมารี · กาเตนา",`${o.catena} วัน${o.tessera?` · เทสเซราครบชุด ${o.tessera} วัน`:""}`],["แม่พระแก้ปม (นพวาร)",`${o.knot} วัน`],["คำภาวนาส่วนตัว",`${o.notes} ข้อ`]];
+  const rows=[["ไปวัด ร่วมมิสซา",`${o.mass} ครั้ง${o.sunDays?` · วันอาทิตย์ ${o.sunMass}/${o.sunDays}`:""}`],["วันที่ครบ 5 อย่าง",`${o.full} วัน`],["อ่านพระคัมภีร์",`${o.ch} บท`],["สวดสายประคำ",`${o.rosDays} วัน · ${o.ros} สาย`],["ภาวนาเช้า",`${o.pray} วัน`],["พระเมตตา บ่ายสาม",`${o.mercy} วัน`],["ภาวนาก่อนนอน",`${o.night} วัน`],["แม่พระมหาทุกข์",`${o.sorrow} วัน`],["พระหฤทัยพระเยซูเจ้า",`${o.sheart} วัน`],["นพวารนักบุญยูดา",`${o.jude} วัน`],["ภาวนาเงียบ",`${o.silent} นาที`],["นับพระพร",`${o.bless} ข้อ`],["แม่พระนิจจานุเคราะห์",sumMode==="m"?`${o.perp} ครั้ง · ${o.perp?"✓ ครบเป้าเดือนละครั้ง":"ยังไม่ครบเป้าเดือนละครั้ง"}`:sumMode==="y"?`${o.perp} ครั้ง · ครบเป้า ${(()=>{let n=0,t=0;for(let m=0;m<12;m++){const a=new Date(s.getFullYear(),m,1);if(a<=td&&new Date(s.getFullYear(),m+1,0)>=START){t++;if(perpMonth(a))n++}}return n+"/"+t})()} เดือน`:`${o.perp} ครั้ง`],["พลมารี · กาเตนา",`${o.catena} วัน${o.tessera?` · เทสเซราครบชุด ${o.tessera} วัน`:""}`],["แม่พระแก้ปม (นพวาร)",`${o.knot} วัน`],["คำภาวนาส่วนตัว",`${o.notes} ข้อ`]];
   document.getElementById("sumRows").innerHTML=o.days?rows.map(([l,v])=>`<div class="srow"><span>${l}</span><b>${v}</b></div>`).join(""):'<p class="note" style="margin:0">ช่วงนี้ยังไม่มีข้อมูล แผนเริ่ม 2 พ.ย. 2569</p>';
 }
 document.querySelectorAll("#sumCard [data-sm]").forEach(b=>b.onclick=()=>{sumMode=b.dataset.sm;sumOff=0;renderSum()});
@@ -1850,9 +2222,12 @@ document.getElementById("bkImport").onclick=()=>{
   const nd=Object.values(o.done||{}).filter(Boolean).length,nn=(o.notes||[]).length;
   bkPending=o;btn.textContent="ยืนยัน รวมข้อมูลเข้าเครื่องนี้";msg.textContent=`พบข้อมูล: อ่านแล้ว ${nd} วัน · คำภาวนาส่วนตัว ${nn} ข้อ จะรวมกับข้อมูลที่มีอยู่ ไม่ลบของเดิม`};
 function merge(o){
-  ["done","pray","mary","mercy","night","sorrow","perp","mass","catena","tessera","knot"].forEach(k=>Object.entries(o[k]||{}).forEach(([a,v])=>{if(v)S[k][a]=true}));
+  ["done","pray","mary","mercy","night","sorrow","perp","mass","catena","tessera","knot","sheart","jude"].forEach(k=>Object.entries(o[k]||{}).forEach(([a,v])=>{if(v)S[k][a]=true}));
   if(!S.knotNov&&o.knotNov)S.knotNov=o.knotNov;if(!S.knotIntent&&o.knotIntent)S.knotIntent=o.knotIntent;(o.knotDone||[]).forEach(x=>{if(!S.knotDone.includes(x))S.knotDone.push(x)});
-  ["ros","dm","sev"].forEach(k=>Object.entries(o[k]||{}).forEach(([a,v])=>{S[k][a]=Math.max(S[k][a]||0,v||0)}));
+  ["ros","dm","sev","shc","silent"].forEach(k=>Object.entries(o[k]||{}).forEach(([a,v])=>{S[k][a]=Math.max(S[k][a]||0,v||0)}));
+  if(!S.judeNov&&o.judeNov)S.judeNov=o.judeNov;if(!S.judeIntent&&o.judeIntent)S.judeIntent=o.judeIntent;(o.judeDone||[]).forEach(x=>{if(!S.judeDone.includes(x))S.judeDone.push(x)});
+  ["bless","diary"].forEach(key=>{const seen=new Set(S[key].map(e=>e.d+"|"+e.t));(o[key]||[]).forEach(e=>{if(e&&e.t&&!seen.has(e.d+"|"+e.t))S[key].push(e)});S[key].sort((a,b)=>b.d-a.d)});
+  if(!S.retreat&&o.retreat)S.retreat=o.retreat;(o.retreatDone||[]).forEach(r=>{if(r&&!S.retreatDone.some(x=>x.start===r.start))S.retreatDone.push(r)});
   const seen=new Set(S.notes.map(e=>e.d+"|"+e.t));(o.notes||[]).forEach(e=>{if(e&&e.t&&!seen.has(e.d+"|"+e.t))S.notes.push(e)});
   Object.entries(o.ptext||{}).forEach(([a,v])=>{if(S.ptext[a]==null)S.ptext[a]=v});
   S.notes.sort((a,b)=>b.d-a.d);save();
@@ -1889,19 +2264,19 @@ const rays=(cx,cy,n,len,col,w)=>Array.from({length:n},(_,i)=>{const a=i*Math.PI*
 const heart=(x,y,s,c)=>`<path transform="translate(${x} ${y}) scale(${s})" d="M0 12C-14 2-14-10-6-12C-2-13 0-10 0-8C0-10 2-13 6-12C14-10 14 2 0 12Z" fill="${c}"/>`;
 const rose=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><circle r="11" fill="#f4a7b9"/><circle r="7" fill="#ee8aa2"/><path d="M-4 0Q0-6 4 0Q0 4-4 0Z" fill="#e06b8b"/><path d="M-10 9Q-16 18-8 16Z M10 9Q16 18 8 16Z" fill="#8cc584"/></g>`;
 const EMB={
-  heartbook:()=>SVGW("#d6e4fb",`<path d="M40 112L80 104L120 112V128L80 120L40 128Z" fill="#fdfbf5" stroke="#1f4fbf" stroke-width="2"/><line x1="80" y1="104" x2="80" y2="120" stroke="#1f4fbf" stroke-width="2"/>${heart(80,72,2.6,"#e05a6a")}<path d="M80 34C72 44 76 50 80 52C84 50 88 44 80 34Z" fill="#f2a93b"/><path d="M80 42C77 46 78 49 80 50C82 49 83 46 80 42Z" fill="#fff1a6"/>`),
+  heartbook:()=>SVGW("#d6e4fb",`<path d="M40 112L80 104L120 112V128L80 120L40 128Z" fill="#fdfbf5" stroke="#0b6f86" stroke-width="2"/><line x1="80" y1="104" x2="80" y2="120" stroke="#0b6f86" stroke-width="2"/>${heart(80,72,2.6,"#e05a6a")}<path d="M80 34C72 44 76 50 80 52C84 50 88 44 80 34Z" fill="#f2a93b"/><path d="M80 42C77 46 78 49 80 50C82 49 83 46 80 42Z" fill="#fff1a6"/>`),
   roses:()=>SVGW("#fde3ea",`<rect x="77" y="30" width="6" height="58" rx="2" fill="#8a5a3c"/><rect x="62" y="44" width="36" height="6" rx="2" fill="#8a5a3c"/>${rose(54,96,1.3)}${rose(80,108,1.5)}${rose(106,96,1.3)}${rose(66,124,1.1)}${rose(94,124,1.1)}`),
-  quill:()=>SVGW("#eaf1fd",`<path d="M36 118L124 118L124 130L36 130Z" fill="#fdfbf5" stroke="#1f4fbf" stroke-width="2"/><path d="M58 108C70 70 98 40 122 30C114 58 92 90 64 108Z" fill="#ffffff" stroke="#1f4fbf" stroke-width="2"/><path d="M64 108L52 122" stroke="#1f4fbf" stroke-width="3" stroke-linecap="round"/>${heart(104,96,1.3,"#e05a6a")}`),
+  quill:()=>SVGW("#eaf1fd",`<path d="M36 118L124 118L124 130L36 130Z" fill="#fdfbf5" stroke="#0b6f86" stroke-width="2"/><path d="M58 108C70 70 98 40 122 30C114 58 92 90 64 108Z" fill="#ffffff" stroke="#0b6f86" stroke-width="2"/><path d="M64 108L52 122" stroke="#0b6f86" stroke-width="3" stroke-linecap="round"/>${heart(104,96,1.3,"#e05a6a")}`),
   lilyflame:()=>SVGW("#fff4dc",`<path d="M80 136V70" stroke="#6fae67" stroke-width="4"/><path d="M80 112Q60 104 58 92Q72 96 80 108" fill="#8cc584"/><g fill="#ffffff" stroke="#c9b27a" stroke-width="1.5"><path d="M80 72C70 60 66 46 72 38C78 46 80 58 80 72Z"/><path d="M80 72C90 60 94 46 88 38C82 46 80 58 80 72Z"/><path d="M80 72C74 54 76 40 80 30C84 40 86 54 80 72Z"/></g><path d="M118 70C110 82 112 92 118 96C124 92 126 82 118 70Z" fill="#f2a93b"/><path d="M118 80C115 86 116 90 118 92C120 90 121 86 118 80Z" fill="#fff1a6"/>`),
   mercy:()=>SVGW("#eef4ff",`<path d="M80 62L44 150H76Z" fill="#cfe2ff"/><path d="M80 62L116 150H84Z" fill="#f6b7bd"/>${heart(80,58,2,"#e05a6a")}<path d="M80 36C76 42 78 46 80 47C82 46 84 42 80 36Z" fill="#f2a93b"/>`),
-  bird:()=>SVGW("#e4f4e1",`<circle cx="112" cy="46" r="16" fill="#fff1a6"/>${rays(112,46,12,26,"#f3cf5b",2)}<rect x="56" y="64" width="8" height="64" rx="2" fill="#8a5a3c"/><rect x="38" y="60" width="44" height="8" rx="2" fill="#8a5a3c"/><g transform="translate(104 100)" stroke="#1f4fbf" stroke-width="2" stroke-linejoin="round"><path d="M-22 4C-14-6 6-8 16-2L26-6L20 4C12 14-10 16-22 4Z" fill="#ffffff"/><path d="M-6-2C-2-18 8-26 18-28C14-16 8-6-2 0Z" fill="#cfe2ff"/><circle cx="14" cy="-2" r="1.6" fill="#1f4fbf" stroke="none"/></g><path d="M30 138Q80 120 130 138V160H30Z" fill="#8cc584"/>`),
-  ihs:()=>SVGW("#fff6d8",`${rays(80,80,24,58,"#f3cf5b",3)}<circle cx="80" cy="80" r="34" fill="#fffbe8" stroke="#e2b84a" stroke-width="3"/><text x="80" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="700" fill="#1f4fbf">IHS</text><rect x="78" y="52" width="4" height="12" fill="#1f4fbf"/><rect x="73" y="56" width="14" height="4" fill="#1f4fbf"/>`),
+  bird:()=>SVGW("#e4f4e1",`<circle cx="112" cy="46" r="16" fill="#fff1a6"/>${rays(112,46,12,26,"#f3cf5b",2)}<rect x="56" y="64" width="8" height="64" rx="2" fill="#8a5a3c"/><rect x="38" y="60" width="44" height="8" rx="2" fill="#8a5a3c"/><g transform="translate(104 100)" stroke="#0b6f86" stroke-width="2" stroke-linejoin="round"><path d="M-22 4C-14-6 6-8 16-2L26-6L20 4C12 14-10 16-22 4Z" fill="#ffffff"/><path d="M-6-2C-2-18 8-26 18-28C14-16 8-6-2 0Z" fill="#cfe2ff"/><circle cx="14" cy="-2" r="1.6" fill="#0b6f86" stroke="none"/></g><path d="M30 138Q80 120 130 138V160H30Z" fill="#8cc584"/>`),
+  ihs:()=>SVGW("#fff6d8",`${rays(80,80,24,58,"#f3cf5b",3)}<circle cx="80" cy="80" r="34" fill="#fffbe8" stroke="#e2b84a" stroke-width="3"/><text x="80" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="700" fill="#0b6f86">IHS</text><rect x="78" y="52" width="4" height="12" fill="#0b6f86"/><rect x="73" y="56" width="14" height="4" fill="#0b6f86"/>`),
   doors:()=>SVGW("#dfeafb",`<rect x="50" y="40" width="60" height="96" rx="30" fill="#fff6cc"/>${rays(80,86,10,40,"#fff1a6",4)}<rect x="77" y="58" width="6" height="50" fill="#e2b84a"/><rect x="64" y="70" width="32" height="6" fill="#e2b84a"/><path d="M50 70Q50 40 80 40V136H50Z" fill="#8fb0e8" transform="skewY(8) translate(-14 -8)"/><path d="M110 70Q110 40 80 40V136H110Z" fill="#8fb0e8" transform="skewY(-8) translate(14 36)"/>`),
-  bowl:()=>SVGW("#e9f1ff",`<path d="M42 92H118Q114 128 80 130Q46 128 42 92Z" fill="#ffffff" stroke="#1f4fbf" stroke-width="2"/><path d="M42 92H118" stroke="#6f9be0" stroke-width="5"/><path d="M42 100H118" stroke="#6f9be0" stroke-width="2"/>${heart(80,64,1.8,"#e05a6a")}<path d="M56 46Q60 38 64 46M96 46Q100 38 104 46" stroke="#f3cf5b" stroke-width="2.5" fill="none" stroke-linecap="round"/>`),
+  bowl:()=>SVGW("#e9f1ff",`<path d="M42 92H118Q114 128 80 130Q46 128 42 92Z" fill="#ffffff" stroke="#0b6f86" stroke-width="2"/><path d="M42 92H118" stroke="#6f9be0" stroke-width="5"/><path d="M42 100H118" stroke="#6f9be0" stroke-width="2"/>${heart(80,64,1.8,"#e05a6a")}<path d="M56 46Q60 38 64 46M96 46Q100 38 104 46" stroke="#f3cf5b" stroke-width="2.5" fill="none" stroke-linecap="round"/>`),
   rosary:()=>{const b=Array.from({length:22},(_,i)=>{const a=-Math.PI/2+i*Math.PI*2/22;return`<circle cx="${(80+Math.cos(a)*40).toFixed(1)}" cy="${(70+Math.sin(a)*40).toFixed(1)}" r="${i%11===0?5:3.6}" fill="#6f9be0"/>`}).join("");
-    return SVGW("#eef3ff",`${b}<line x1="80" y1="110" x2="80" y2="124" stroke="#6f9be0" stroke-width="2"/><rect x="77" y="122" width="6" height="26" rx="1.5" fill="#1f4fbf"/><rect x="70" y="128" width="20" height="6" rx="1.5" fill="#1f4fbf"/>`)},
+    return SVGW("#eef3ff",`${b}<line x1="80" y1="110" x2="80" y2="124" stroke="#6f9be0" stroke-width="2"/><rect x="77" y="122" width="6" height="26" rx="1.5" fill="#0b6f86"/><rect x="70" y="128" width="20" height="6" rx="1.5" fill="#0b6f86"/>`)},
   host:()=>SVGW("#fdf3d6",`${rays(80,72,20,52,"#f3cf5b",3)}<circle cx="80" cy="72" r="30" fill="#fffdf4" stroke="#e2b84a" stroke-width="3"/><rect x="77" y="56" width="6" height="32" fill="#e8d9a8"/><rect x="66" y="66" width="28" height="6" fill="#e8d9a8"/><path d="M76 102H84L90 140H70Z" fill="#e2b84a"/><rect x="62" y="138" width="36" height="6" rx="2" fill="#e2b84a"/>`),
-  mountain:()=>SVGW("#d8e9fb",`<circle cx="118" cy="40" r="12" fill="#fff1a6"/><path d="M14 140L62 66L84 98L104 72L148 140Z" fill="#8fb0e8"/><path d="M62 66L72 82L64 80L56 88L52 82Z" fill="#ffffff"/><path d="M104 72L114 88L106 86L100 92L96 86Z" fill="#ffffff"/><path d="M62 66V38" stroke="#1f4fbf" stroke-width="2.5"/><path d="M62 38L82 44L62 50Z" fill="#f2a93b"/><path d="M14 140Q80 124 148 140V160H14Z" fill="#8cc584"/>`)
+  mountain:()=>SVGW("#d8e9fb",`<circle cx="118" cy="40" r="12" fill="#fff1a6"/><path d="M14 140L62 66L84 98L104 72L148 140Z" fill="#8fb0e8"/><path d="M62 66L72 82L64 80L56 88L52 82Z" fill="#ffffff"/><path d="M104 72L114 88L106 86L100 92L96 86Z" fill="#ffffff"/><path d="M62 66V38" stroke="#0b6f86" stroke-width="2.5"/><path d="M62 38L82 44L62 50Z" fill="#f2a93b"/><path d="M14 140Q80 124 148 140V160H14Z" fill="#8cc584"/>`)
 };
 const CALRAW=`
 1-1|สมโภชพระนางมารีย์ พระชนนีของพระเจ้า|mary|วันแรกของปี พระศาสนจักรเฉลิมฉลองพระนางมารีย์ในฐานะพระมารดาของพระเยซูเจ้า ผู้ทรงเป็นพระเจ้าและมนุษย์
@@ -2392,17 +2767,17 @@ const CALRAW=`
 `;
 Object.assign(EMB,{
   mary:()=>{const st=Array.from({length:12},(_,i)=>{const a=-Math.PI/2+i*Math.PI*2/12;return`<circle cx="${(80+Math.cos(a)*44).toFixed(1)}" cy="${(80+Math.sin(a)*44).toFixed(1)}" r="4" fill="#f3cf5b"/>`}).join("");
-    return SVGW("#dbe8fb",`${st}<text x="80" y="96" text-anchor="middle" font-family="Georgia,serif" font-size="44" font-style="italic" fill="#1f4fbf">M</text><path d="M62 108H98" stroke="#1f4fbf" stroke-width="2"/>`)},
+    return SVGW("#dbe8fb",`${st}<text x="80" y="96" text-anchor="middle" font-family="Georgia,serif" font-size="44" font-style="italic" fill="#0b6f86">M</text><path d="M62 108H98" stroke="#0b6f86" stroke-width="2"/>`)},
   lord:()=>SVGW("#fff6d8",`${rays(80,72,16,56,"#f3cf5b",3)}<rect x="74" y="36" width="12" height="92" rx="2" fill="#8a5a3c"/><rect x="52" y="58" width="56" height="12" rx="2" fill="#8a5a3c"/><path d="M60 128Q80 120 100 128" stroke="#8cc584" stroke-width="6" fill="none"/>`),
   ap:()=>SVGW("#e3ecfb",`<g transform="rotate(-30 80 80)"><circle cx="80" cy="44" r="13" fill="none" stroke="#e2b84a" stroke-width="6"/><rect x="77" y="56" width="6" height="64" fill="#e2b84a"/><rect x="83" y="104" width="12" height="6" fill="#e2b84a"/><rect x="83" y="114" width="9" height="6" fill="#e2b84a"/></g><g transform="rotate(30 80 80)"><circle cx="80" cy="44" r="13" fill="none" stroke="#9aa9c4" stroke-width="6"/><rect x="77" y="56" width="6" height="64" fill="#9aa9c4"/><rect x="83" y="104" width="12" height="6" fill="#9aa9c4"/><rect x="83" y="114" width="9" height="6" fill="#9aa9c4"/></g>`),
   mt:()=>SVGW("#fde3ea",`<path d="M84 138C80 100 82 70 100 34" stroke="#5f9e5a" stroke-width="4" fill="none" stroke-linecap="round"/>${Array.from({length:8},(_,i)=>{const y=126-i*12,x=84+i*2.2;return`<path d="M${x} ${y}q-18 -2 -26 -14q16 0 26 10Z" fill="#8cc584"/><path d="M${x} ${y}q16 -6 22 -20q-14 4 -22 16Z" fill="#8cc584"/>`}).join("")}<path d="M44 54L52 40L60 52L68 38L74 54Z" fill="#f3cf5b"/><rect x="44" y="54" width="30" height="7" rx="2" fill="#e2b84a"/>`),
-  bp:()=>SVGW("#e9f1ff",`<path d="M58 120V72Q58 50 74 38Q80 46 80 52Q80 46 86 38Q102 50 102 72V120Z" fill="#fdfbf5" stroke="#1f4fbf" stroke-width="2"/><path d="M80 56V120M62 92H98" stroke="#e2b84a" stroke-width="4"/><path d="M120 140V52" stroke="#e2b84a" stroke-width="4"/><path d="M120 52Q120 34 108 36Q100 38 104 48" stroke="#e2b84a" stroke-width="4" fill="none" stroke-linecap="round"/>`),
-  dr:()=>SVGW("#eef3ff",`<path d="M34 104L80 96L126 104V128L80 120L34 128Z" fill="#fdfbf5" stroke="#1f4fbf" stroke-width="2"/><line x1="80" y1="96" x2="80" y2="120" stroke="#1f4fbf" stroke-width="2"/><path d="M70 92C78 64 100 40 120 32C114 54 98 78 76 94Z" fill="#ffffff" stroke="#1f4fbf" stroke-width="2"/>${rays(56,52,8,14,"#f3cf5b",2.5)}<circle cx="56" cy="52" r="7" fill="#fff1a6"/>`),
+  bp:()=>SVGW("#e9f1ff",`<path d="M58 120V72Q58 50 74 38Q80 46 80 52Q80 46 86 38Q102 50 102 72V120Z" fill="#fdfbf5" stroke="#0b6f86" stroke-width="2"/><path d="M80 56V120M62 92H98" stroke="#e2b84a" stroke-width="4"/><path d="M120 140V52" stroke="#e2b84a" stroke-width="4"/><path d="M120 52Q120 34 108 36Q100 38 104 48" stroke="#e2b84a" stroke-width="4" fill="none" stroke-linecap="round"/>`),
+  dr:()=>SVGW("#eef3ff",`<path d="M34 104L80 96L126 104V128L80 120L34 128Z" fill="#fdfbf5" stroke="#0b6f86" stroke-width="2"/><line x1="80" y1="96" x2="80" y2="120" stroke="#0b6f86" stroke-width="2"/><path d="M70 92C78 64 100 40 120 32C114 54 98 78 76 94Z" fill="#ffffff" stroke="#0b6f86" stroke-width="2"/>${rays(56,52,8,14,"#f3cf5b",2.5)}<circle cx="56" cy="52" r="7" fill="#fff1a6"/>`),
   vg:()=>SVGW("#f6f0ff",`<path d="M80 140V64" stroke="#6fae67" stroke-width="4"/><path d="M80 118Q58 110 56 96Q72 100 80 114M80 104Q100 96 104 84Q88 88 80 100" fill="#8cc584"/><g fill="#ffffff" stroke="#c9b27a" stroke-width="1.5"><path d="M80 66C68 54 64 38 70 30C78 40 80 52 80 66Z"/><path d="M80 66C92 54 96 38 90 30C82 40 80 52 80 66Z"/><path d="M80 66C74 48 76 32 80 22C84 32 86 48 80 66Z"/></g><circle cx="80" cy="56" r="2.5" fill="#f3cf5b"/>`),
   pr:()=>SVGW("#fdf3d6",`${rays(80,50,14,30,"#f3cf5b",2.5)}<circle cx="80" cy="50" r="16" fill="#fffdf4" stroke="#e2b84a" stroke-width="2"/><path d="M80 42V58M72 50H88" stroke="#e8d9a8" stroke-width="3"/><path d="M58 70H102Q100 96 80 98Q60 96 58 70Z" fill="#e2b84a"/><rect x="77" y="98" width="6" height="24" fill="#e2b84a"/><path d="M62 132Q80 120 98 132Z" fill="#e2b84a"/>`),
   king:()=>SVGW("#fff4dc",`<path d="M40 112L46 60L64 84L80 52L96 84L114 60L120 112Z" fill="#f3cf5b" stroke="#c99a2e" stroke-width="2"/><rect x="40" y="112" width="80" height="14" rx="3" fill="#e2b84a"/><circle cx="80" cy="119" r="4" fill="#e05a6a"/><circle cx="60" cy="119" r="3.5" fill="#6f9be0"/><circle cx="100" cy="119" r="3.5" fill="#6f9be0"/><path d="M80 40V30M75 35H85" stroke="#c99a2e" stroke-width="3"/>`),
-  ang:()=>SVGW("#eaf1fd",`<ellipse cx="80" cy="44" rx="18" ry="5" fill="none" stroke="#f3cf5b" stroke-width="3"/><path d="M78 86C60 62 34 56 22 64C30 76 44 82 54 84C40 88 30 96 28 104C46 106 62 100 78 92Z" fill="#ffffff" stroke="#1f4fbf" stroke-width="2"/><path d="M82 86C100 62 126 56 138 64C130 76 116 82 106 84C120 88 130 96 132 104C114 106 98 100 82 92Z" fill="#ffffff" stroke="#1f4fbf" stroke-width="2"/>${heart(80,104,1.4,"#f4a7b9")}`),
-  lay:()=>SVGW("#fdeee4",`<path d="M44 128V80L80 50L116 80V128Z" fill="#fdfbf5" stroke="#1f4fbf" stroke-width="2"/><path d="M36 84L80 46L124 84" stroke="#e07a7f" stroke-width="6" fill="none" stroke-linecap="round"/>${heart(80,94,1.6,"#e05a6a")}<path d="M44 128H116" stroke="#8cc584" stroke-width="6"/>`),
+  ang:()=>SVGW("#eaf1fd",`<ellipse cx="80" cy="44" rx="18" ry="5" fill="none" stroke="#f3cf5b" stroke-width="3"/><path d="M78 86C60 62 34 56 22 64C30 76 44 82 54 84C40 88 30 96 28 104C46 106 62 100 78 92Z" fill="#ffffff" stroke="#0b6f86" stroke-width="2"/><path d="M82 86C100 62 126 56 138 64C130 76 116 82 106 84C120 88 130 96 132 104C114 106 98 100 82 92Z" fill="#ffffff" stroke="#0b6f86" stroke-width="2"/>${heart(80,104,1.4,"#f4a7b9")}`),
+  lay:()=>SVGW("#fdeee4",`<path d="M44 128V80L80 50L116 80V128Z" fill="#fdfbf5" stroke="#0b6f86" stroke-width="2"/><path d="M36 84L80 46L124 84" stroke="#e07a7f" stroke-width="6" fill="none" stroke-linecap="round"/>${heart(80,94,1.6,"#e05a6a")}<path d="M44 128H116" stroke="#8cc584" stroke-width="6"/>`),
   jos:()=>SVGW("#eef6e8",`<path d="M64 140V66" stroke="#6fae67" stroke-width="4"/><g fill="#ffffff" stroke="#c9b27a" stroke-width="1.5"><path d="M64 68C54 58 52 44 57 38C62 46 64 56 64 68Z"/><path d="M64 68C74 58 76 44 71 38C66 46 64 56 64 68Z"/></g><path d="M64 110Q48 104 46 92Q58 96 64 106" fill="#8cc584"/><path d="M92 76V132H128V120H104V76Z" fill="#c99a6a" stroke="#8a5a3c" stroke-width="1.5"/><path d="M92 90H98M92 104H98M92 118H98" stroke="#8a5a3c" stroke-width="1.5"/>`),
   all:()=>SVGW("#fff6d8",`${[[44,70],[80,58],[116,70],[60,104],[100,104]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="17" fill="none" stroke="#f3cf5b" stroke-width="5"/><circle cx="${x}" cy="${y}" r="9" fill="#fdfbf5"/>`).join("")}${rays(80,58,10,8,"#e2b84a",2)}`),
   souls:()=>SVGW("#e4e8fb",`<rect x="68" y="72" width="24" height="60" rx="3" fill="#fdfbf5" stroke="#9aa9c4" stroke-width="2"/><path d="M80 72V64" stroke="#5b4a44" stroke-width="2"/><path d="M80 34C70 48 72 58 80 62C88 58 90 48 80 34Z" fill="#f2a93b"/><path d="M80 46C76 52 77 57 80 59C83 57 84 52 80 46Z" fill="#fff1a6"/><circle cx="80" cy="54" r="30" fill="#fff1a6" opacity=".25"/><path d="M52 132H108" stroke="#9aa9c4" stroke-width="4"/>`)
@@ -2686,7 +3061,7 @@ function petals(level){
   const id=++fxRun,t0=performance.now(),dur=level>=4?6500:3800;
   (function step(t){if(id!==fxRun)return;const k=(t-t0)/dur;g.clearRect(0,0,w,h);if(k>1)return;
     g.globalAlpha=k>.8?(1-k)/.2:1;
-    P.forEach(p=>{p.y+=p.vy;p.x+=p.vx+Math.sin(t/500+p.sw)*.6;p.a+=p.va;g.save();g.translate(p.x,p.y);g.rotate(p.a);g.fillStyle=p.c;g.strokeStyle="rgba(31,79,191,.25)";g.lineWidth=.8;
+    P.forEach(p=>{p.y+=p.vy;p.x+=p.vx+Math.sin(t/500+p.sw)*.6;p.a+=p.va;g.save();g.translate(p.x,p.y);g.rotate(p.a);g.fillStyle=p.c;g.strokeStyle="rgba(6,72,88,.25)";g.lineWidth=.8;
       g.beginPath();g.ellipse(0,0,p.r,p.r*.55,0,0,7);g.fill();g.stroke();g.restore()});
     requestAnimationFrame(step)})(t0);
 }
@@ -2696,6 +3071,152 @@ document.getElementById("cel").addEventListener("click",e=>{if(e.target.id==="ce
 addEventListener("keydown",e=>{if(e.key==="Escape"&&!document.getElementById("cel").hidden)closeCel()});
 
 if("serviceWorker" in navigator&&location.protocol==="https:"&&location.hostname.endsWith("github.io"))navigator.serviceWorker.register("sw.js").catch(()=>{});
+
+// ---------- บันทึกใจ: count blessings (own list + answered prayers), silent prayer (timer, reflection, retreat), diary
+S.bless=S.bless||[];S.diary=S.diary||[];S.silent=S.silent||{};S.retreatDone=S.retreatDone||[];
+let jMode="bless";
+function jShow(m){jMode=m;document.querySelectorAll("#jSeg [data-j]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.j===m));
+  [["bless","jBless"],["silent","jSilent"],["diary","jDiary"]].forEach(([x,id])=>document.getElementById(id).hidden=x!==m);renderJournal()}
+document.querySelectorAll("#jSeg [data-j]").forEach(b=>b.onclick=()=>jShow(b.dataset.j));
+function renderJournal(){if(jMode==="bless")renderBless();else if(jMode==="silent")renderSilent();else renderDiary()}
+const hhmm=t=>{const d=new Date(t);return`${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")} น.`};
+const sameMonth=(a,b)=>a.getFullYear()===b.getFullYear()&&a.getMonth()===b.getMonth();
+const onDay=(list,k)=>list.filter(e=>dkey(new Date(e.d))===k).length;
+
+// count blessings
+let blDel=null;
+function renderBless(){
+  const td=today(),k=dkey(td),ans=S.notes.filter(e=>e.ans),tdN=onDay(S.bless,k),moN=S.bless.filter(e=>sameMonth(new Date(e.d),td)).length;
+  document.getElementById("blStats").innerHTML=[[tdN,"วันนี้"],[moN,"เดือนนี้"],[S.bless.length+ans.length,"พระพรทั้งหมด"]].map(([b,t])=>`<div class="stat"><b>${b}</b><span>${t}</span></div>`).join("");
+  document.getElementById("blToday").innerHTML=`<span class="beads">${[0,1,2].map(i=>`<span class="bead${i<tdN?" on":""}"></span>`).join("")}</span><span>${tdN>=3?"ครบ 3 ข้อวันนี้แล้ว ขอบพระคุณพระเจ้า":`ลองนับพระพรวันละ 3 ข้อ · วันนี้ ${tdN} ข้อ`}</span>`;
+  document.getElementById("blCount").textContent=`${S.bless.length} ข้อ`;
+  const box=document.getElementById("blList");
+  box.innerHTML=S.bless.length?S.bless.map((e,i)=>`<div class="entry bless"><p>${esc(e.t)}</p><div class="meta"><span class="when">${dShort(new Date(e.d))} · ${hhmm(e.d)}</span><span>${blDel===i?`<button class="linkbtn" type="button" data-blx="${i}" style="color:#b23b3b">ยืนยันลบ</button><button class="linkbtn" type="button" data-blc="1">ไม่ลบ</button>`:`<button class="linkbtn" type="button" data-bld="${i}">ลบ</button>`}</span></div></div>`).join(""):'<p class="note" style="margin:0">ยังไม่มีพระพรที่บันทึกไว้ เริ่มข้อแรกด้านบนได้เลย</p>';
+  box.querySelectorAll("[data-bld]").forEach(b=>b.onclick=()=>{blDel=+b.dataset.bld;renderBless()});
+  box.querySelectorAll("[data-blc]").forEach(b=>b.onclick=()=>{blDel=null;renderBless()});
+  box.querySelectorAll("[data-blx]").forEach(b=>b.onclick=()=>{S.bless.splice(+b.dataset.blx,1);blDel=null;save();renderBless()});
+  document.getElementById("blAns").innerHTML=ans.length?ans.map(e=>`<div class="entry ans"><p>${esc(e.t)}</p><div class="meta"><span class="when">ภาวนาเมื่อ ${dShort(new Date(e.d))} · ได้รับคำตอบแล้ว 🙏</span></div></div>`).join(""):'<p class="note" style="margin:0">ยังไม่มี เมื่อคำภาวนาข้อไหนได้รับคำตอบ ไปกด "ได้รับคำตอบแล้ว" ในแท็บภาวนา แล้วจะมาแสดงที่นี่</p>';
+}
+document.getElementById("blSave").onclick=()=>{const ta=document.getElementById("blText"),t=ta.value.trim();if(!t){ta.focus();return}
+  S.bless.unshift({t,d:Date.now()});ta.value="";blDel=null;save();renderBless();
+  const b=document.getElementById("blSave");b.textContent="✓ บันทึกแล้ว ขอบพระคุณพระเจ้า";b.classList.add("on");setTimeout(()=>{b.textContent="บันทึกพระพร";b.classList.remove("on")},1600)};
+document.getElementById("blGoPray").onclick=()=>{showView("pray");const el=document.getElementById("pText");if(el)el.scrollIntoView({block:"center"})};
+
+// silent prayer
+const SIL_MED=[
+ ["เสียงกระซิบแผ่วเบา","พระเจ้าไม่ได้อยู่ในลมพายุ แผ่นดินไหว หรือไฟ แต่อยู่ในเสียงกระซิบแผ่วเบา","1 พงศ์กษัตริย์ 19:11-12","วันนี้มีเสียงอะไรในใจที่ดังจนกลบเสียงของพระองค์"],
+ ["จงนิ่งสงบ","จงนิ่งสงบ และรู้เถิดว่าเราคือพระเจ้า","สดุดี 46:10","ลองวางทุกอย่างลงก่อน แล้วอยู่ต่อหน้าพระองค์โดยไม่ต้องพูดอะไร"],
+ ["มาพักผ่อนกับเรา","จงมาในที่สงบกับเรา แล้วพักผ่อนสักหน่อยเถิด","มาระโก 6:31","ตอนนี้ใจเหนื่อยเรื่องอะไรที่สุด ลองมอบเรื่องนั้นไว้กับพระองค์"],
+ ["มารีย์นั่งฟัง","มารีย์นั่งแทบพระบาทและฟังพระวาจา พระเยซูเจ้าตรัสว่าเธอเลือกส่วนที่ดีที่สุด","ลูกา 10:39-42","วันนี้เราวุ่นวายกับหลายเรื่องเหมือนมารธาหรือเปล่า"],
+ ["เรียกชื่อ","เราเรียกเจ้าตามชื่อ เจ้าเป็นของเรา เจ้ามีค่าในสายตาเรา และเรารักเจ้า","อิสยาห์ 43:1-4","ลองฟังพระองค์เรียกชื่อเราช้า ๆ ในความเงียบ"],
+ ["ผู้เลี้ยงที่ดี","พระเจ้าทรงเป็นผู้เลี้ยงดูข้าพเจ้า พระองค์ทรงนำข้าพเจ้าไปยังลำธารที่สงบ และฟื้นฟูจิตใจข้าพเจ้า","สดุดี 23:1-3","ตอนนี้ใจต้องการการฟื้นฟูเรื่องอะไร"],
+ ["อยู่ในเรา","จงอยู่ในเรา และเราจะอยู่ในท่าน กิ่งเกิดผลเองไม่ได้ถ้าไม่อยู่กับเถาองุ่น","ยอห์น 15:4","มีอะไรที่เราพยายามทำเองคนเดียวจนเหนื่อย"],
+ ["ห้องส่วนตัว","เมื่อท่านภาวนา จงเข้าห้อง ปิดประตู แล้วภาวนาต่อพระบิดาผู้ทรงอยู่ในที่ลับ","มัทธิว 6:6","ห้องเงียบของใจเราวันนี้อยู่ตรงไหน"],
+ ["ขอบพระคุณ","จงขอบพระคุณพระเจ้าในทุกกรณี","1 เธสะโลนิกา 5:18","นึกถึงพระพรเล็ก ๆ สามเรื่องของวันนี้ แล้วขอบพระคุณทีละเรื่อง"],
+ ["สันติสุขที่โลกให้ไม่ได้","เรามอบสันติสุขของเราแก่ท่าน อย่าให้ใจของท่านวุ่นวายหรือหวาดกลัวเลย","ยอห์น 14:27","รับสันติสุขของพระองค์ไว้ ทุกครั้งที่หายใจเข้า"]];
+const RETREATS={
+ r3:{name:"เข้าเงียบ 3 วัน",sub:"หยุดพัก ฟัง แล้วก้าวต่อไปกับพระองค์ · วันละ 15 นาที",days:[
+  ["หยุดและฟัง","1 พงศ์กษัตริย์ 19:11-12","เอลียาห์หนีมาด้วยความเหนื่อยล้า พระเจ้าไม่ได้มาในพายุ แต่มาในเสียงกระซิบแผ่วเบา","วันนี้ขอแค่หยุด แล้วบอกพระองค์ว่าเราเหนื่อยเรื่องอะไร",15],
+  ["รับความรัก","ยอห์น 15:9","พระบิดาทรงรักเราอย่างไร เราก็รักท่านอย่างนั้น จงอยู่ในความรักของเรา","ลองรับความรักของพระองค์โดยไม่ต้องทำอะไรเพื่อให้สมควร",15],
+  ["ก้าวต่อไปกับพระองค์","มีคาห์ 6:8","จงทำความยุติธรรม รักความเมตตา และดำเนินชีวิตอย่างถ่อมตนกับพระเจ้า","หลังเข้าเงียบ อยากเปลี่ยนอะไรหนึ่งเรื่องเล็ก ๆ ในชีวิตประจำวัน",15]]},
+ r7:{name:"เข้าเงียบ 7 วัน",sub:"เดินทางกับพระเจ้าหนึ่งสัปดาห์ · วันละ 20 นาที",days:[
+  ["ฉันเป็นที่รักของพระเจ้า","อิสยาห์ 43:1-4","เราเรียกเจ้าตามชื่อ เจ้ามีค่าในสายตาเรา และเรารักเจ้า","อ่านประโยคนี้ช้า ๆ แทนชื่อของเราลงไป แล้วรู้สึกอย่างไร",20],
+  ["พระเจ้าในสิ่งสร้าง","สดุดี 8:3-4","เมื่อข้าพเจ้ามองดูฟ้าสวรรค์ ดวงจันทร์และดวงดาวที่พระองค์ทรงสร้าง มนุษย์เป็นใครเล่าที่พระองค์ทรงระลึกถึง","วันนี้ออกไปมองท้องฟ้าหรือต้นไม้สักครู่ แล้วขอบพระคุณ",20],
+  ["บาปและพระเมตตา","ลูกา 15:20","บิดาเห็นลูกแต่ไกล รู้สึกสงสาร วิ่งออกไปกอดและจูบเขา","มีเรื่องไหนที่อยากกลับไปหาพระบิดา โดยรู้ว่าพระองค์รออยู่แล้ว",20],
+  ["การเรียก","มาระโก 1:16-18","จงตามเรามา แล้วเราจะทำให้ท่านเป็นผู้หาคน เขาก็ทิ้งอวนทันทีแล้วตามพระองค์ไป","อวนของเราวันนี้คืออะไร ที่ทำให้ตามพระองค์ได้ไม่เต็มที่",20],
+  ["พระทรมาน","ยอห์น 15:13","ไม่มีความรักใดยิ่งใหญ่กว่าการสละชีวิตเพื่อมิตรสหาย","มองไม้กางเขนสักครู่ แล้วบอกพระองค์ว่าเราเห็นความรักนั้นอย่างไร",20],
+  ["การกลับคืนชีพ","ยอห์น 20:15-16","มารีย์ร้องไห้ที่พระคูหา จนพระเยซูเจ้าเรียกชื่อนาง นางจึงจำพระองค์ได้","ในความเศร้าของเรา พระองค์กำลังเรียกชื่อเราอยู่ตรงไหน",20],
+  ["ถูกส่งไป","มัทธิว 28:19-20","จงไปเถิด และดูเถิด เราอยู่กับท่านทุกวันตลอดไปจนกว่าจะสิ้นพิภพ","พระองค์ส่งเราไปหาใครในสัปดาห์หน้า",20]]}};
+let silMin=10,silLeft=0,silEnd=0,silRun=false,silTick=null,silAC=null,silWake=null,silMedOff=0,retArm=false;
+function chime(){try{silAC=silAC||new(window.AudioContext||window.webkitAudioContext)();if(silAC.state==="suspended")silAC.resume();const t=silAC.currentTime;
+  [[528,0,.22],[792,.04,.12],[1056,.08,.06]].forEach(([f,dl,v])=>{const o=silAC.createOscillator(),g=silAC.createGain();o.type="sine";o.frequency.value=f;g.gain.setValueAtTime(.0001,t+dl);g.gain.exponentialRampToValueAtTime(v,t+dl+.03);g.gain.exponentialRampToValueAtTime(.0001,t+dl+3.2);o.connect(g);g.connect(silAC.destination);o.start(t+dl);o.stop(t+dl+3.3)})}catch(e){}}
+const mmss=s=>{s=Math.ceil(s);return`${String(Math.floor(s/60)).padStart(2,"0")}:${String(s%60).padStart(2,"0")}`};
+const silRemain=()=>silRun?Math.max(0,(silEnd-Date.now())/1000):silLeft;
+async function wakeOn(){try{if(navigator.wakeLock&&!silWake)silWake=await navigator.wakeLock.request("screen")}catch(e){}}
+function wakeOff(){try{if(silWake){silWake.release();silWake=null}}catch(e){}}
+function silTickFn(){const r=silRemain();document.getElementById("silClock").textContent=mmss(r);if(r<=0)silFinish(true)}
+function silFinish(full){const used=full?silMin*60:silMin*60-silRemain();clearInterval(silTick);silTick=null;silRun=false;silLeft=0;wakeOff();
+  if(used>=30){const k=dkey(today());S.silent[k]=(S.silent[k]||0)+Math.max(1,Math.round(used/60));save()}
+  if(full){chime();if(navigator.vibrate)try{navigator.vibrate([40,60,40])}catch(e){}}
+  document.getElementById("silState").textContent=full?"ครบเวลาแล้ว ปิดด้วยบทข้าแต่พระบิดา 1 จบ":used>=30?`บันทึกเวลาแล้ว ${Math.max(1,Math.round(used/60))} นาที`:"";
+  renderSilent(true)}
+document.getElementById("silGo").onclick=()=>{
+  if(silRun){silLeft=silRemain();silRun=false;clearInterval(silTick);silTick=null;wakeOff();document.getElementById("silState").textContent="พักไว้ก่อน แตะเพื่อภาวนาต่อ"}
+  else{if(!silLeft){silLeft=silMin*60;chime();document.getElementById("silState").textContent="อยู่เงียบ ๆ กับพระองค์ เมื่อครบเวลาจะมีเสียงระฆัง"}
+    else document.getElementById("silState").textContent="อยู่เงียบ ๆ กับพระองค์";
+    silEnd=Date.now()+silLeft*1000;silRun=true;wakeOn();silTick=setInterval(silTickFn,500)}
+  renderSilent(true)};
+document.getElementById("silStop").onclick=()=>silFinish(false);
+document.querySelectorAll("#silPresets [data-min]").forEach(b=>b.onclick=()=>{if(silRun||silLeft)return;silMin=+b.dataset.min;document.getElementById("silState").textContent="";renderSilent(true)});
+document.getElementById("silNext").onclick=()=>{silMedOff++;renderSilent(true)};
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&silRun){wakeOn();silTickFn()}});
+function retState(){const R=S.retreat;if(!R||!RETREATS[R.plan])return null;const P=RETREATS[R.plan],k=dkey(today()),n=R.done.length;
+  return{R,P,n,total:P.days.length,todayDone:R.done.includes(k),fin:n>=P.days.length}}
+function renderSilent(keepState){
+  const k=dkey(today()),td=today(),idle=!silRun&&!silLeft;
+  document.getElementById("silClock").textContent=mmss(idle?silMin*60:silRemain());
+  const go=document.getElementById("silGo");go.textContent=idle?"เริ่มภาวนาเงียบ":silRun?"พักก่อน":"ภาวนาต่อ";go.classList.toggle("on",silRun);
+  document.getElementById("silStop").hidden=idle;
+  document.querySelectorAll("#silPresets [data-min]").forEach(b=>{b.setAttribute("aria-pressed",+b.dataset.min===silMin);b.disabled=!idle});
+  if(!keepState&&idle)document.getElementById("silState").textContent="";
+  let mo=0,all=0;Object.entries(S.silent).forEach(([a,v])=>{all+=v;if(sameMonth(k2d(a),td))mo+=v});
+  document.getElementById("silTotal").textContent=`วันนี้ ${S.silent[k]||0} นาที · เดือนนี้ ${mo} นาที · ทั้งหมด ${all} นาที`;
+  // reflection: today's retreat day, otherwise a daily reflection
+  const rs=retState();let head,m;
+  if(rs&&!rs.fin){const d=rs.todayDone?rs.n-1:rs.n,x=rs.P.days[d];head=`${rs.P.name} · วันที่ ${d+1}`;m=[x[0],x[2],x[1],x[3]]}
+  else{const i=(Math.floor(td/864e5)+silMedOff)%SIL_MED.length;head=silMedOff?"ข้อรำพึงนำ":"ข้อรำพึงนำวันนี้";m=SIL_MED[i]}
+  document.getElementById("silMedHead").textContent=head;
+  document.getElementById("silMed").innerHTML=`<b class="pass-t">${m[0]}</b><div class="pass-q">${m[1]}</div><span class="pass-ref">${m[2]} · ถอดความ</span><div class="pass-heart"><span>คำถามชวนรำพึง</span>${m[3]}</div>`;
+  document.getElementById("silNext").hidden=!!(rs&&!rs.fin);
+  renderRetreat(rs);
+}
+function renderRetreat(rs){
+  const box=document.getElementById("retBox"),done=S.retreatDone.length;
+  if(!rs){box.innerHTML=`<div class="note" style="font-size:.88rem">เลือกแผนเข้าเงียบ แต่ละวันมีหัวข้อรำพึงและเวลาภาวนาเงียบที่แนะนำ ทำวันละครั้ง ข้ามวันได้ แอปจะนับต่อจากวันที่ทำไว้</div>
+    <div class="ret-pick">${Object.entries(RETREATS).map(([id,P])=>`<button type="button" class="ret-opt" data-ret="${id}"><b>${P.name}</b><span>${P.sub}</span></button>`).join("")}</div>${done?`<div class="note">เข้าเงียบครบแผนมาแล้ว ${done} ครั้ง</div>`:""}`;
+    box.querySelectorAll("[data-ret]").forEach(b=>b.onclick=()=>{S.retreat={plan:b.dataset.ret,start:dkey(today()),done:[]};save();renderSilent()});return}
+  const {P,n,total,todayDone,fin}=rs,cur=fin?-1:(todayDone?n-1:n),x=fin?null:P.days[cur];
+  box.innerHTML=`<b class="pass-t">${P.name}</b><div class="ret-days">${P.days.map((_,i)=>`<span class="${i<n?"on":i===cur?"cur":""}">${i+1}</span>`).join("")}</div>
+   ${fin?`<div class="pass"><b class="pass-t">ครบ ${total} วันแล้ว</b><div class="pass-q">ขอบพระคุณพระเจ้าสำหรับเวลาที่ได้อยู่กับพระองค์ ลองเขียนสิ่งที่ได้รับไว้ในไดอารี่</div></div>`
+   :`<div class="note" style="font-size:.88rem">วันที่ ${cur+1}: ${x[0]} · แนะนำภาวนาเงียบ ${x[4]} นาที ข้อรำพึงอยู่ในการ์ดด้านบน</div>
+     <div class="cbtns" style="justify-content:flex-start"><button class="pillbtn" type="button" id="retTimer">ตั้งเวลา ${x[4]} นาที</button><button class="pillbtn${todayDone?" on":""}" type="button" id="retDone">${todayDone?`✓ ทำวันที่ ${cur+1} แล้ว · แตะเพื่อยกเลิก`:`ทำวันที่ ${cur+1} แล้ว`}</button></div>`}
+   <button class="linkbtn" type="button" id="retEnd" style="align-self:flex-start">${fin?"เลือกแผนใหม่":"เลิกแผนนี้"}</button>`;
+  const t=document.getElementById("retTimer");if(t)t.onclick=()=>{if(silRun||silLeft)return;silMin=x[4];renderSilent();document.getElementById("silClock").scrollIntoView({block:"center"})};
+  const d=document.getElementById("retDone");if(d)d.onclick=()=>{const k=dkey(today()),R=S.retreat;
+    if(R.done.includes(k))R.done=R.done.filter(a=>a!==k);else R.done.push(k);
+    if(R.done.length>=RETREATS[R.plan].days.length&&!S.retreatDone.some(r=>r.start===R.start))S.retreatDone.push({plan:R.plan,start:R.start,end:k});
+    save();renderSilent()};
+  document.getElementById("retEnd").onclick=e=>{if(!fin&&!retArm){retArm=true;e.currentTarget.textContent="แตะอีกครั้งเพื่อเลิกแผนนี้";setTimeout(()=>{retArm=false;const b=document.getElementById("retEnd");if(b)b.textContent="เลิกแผนนี้"},3000);return}
+    retArm=false;S.retreat=null;save();renderSilent()};
+}
+
+// diary
+const MOODS=["ขอบคุณ","สงบ","ยินดี","เหนื่อย","กังวล","เศร้า"];
+const DY_PROMPTS=["วันนี้พบพระเจ้าในช่วงไหนของวัน","มีเรื่องอะไรที่อยากเล่าให้พระองค์ฟัง","วันนี้ใครทำให้ยิ้มได้","มีอะไรที่ยังค้างในใจ อยากวางไว้กับพระองค์","พรุ่งนี้อยากเริ่มต้นใหม่ในเรื่องอะไร","ข้อพระวาจาวันนี้พูดอะไรกับใจ","วันนี้ได้ช่วยใคร หรือมีใครช่วยเราบ้าง"];
+let dyMood="",dyDel=null,dyEdit=null;
+function renderDiary(){
+  const td=today();
+  document.getElementById("dyDate").textContent=dShort(td);
+  document.getElementById("dyPrompt").textContent="ชวนเขียน: "+DY_PROMPTS[Math.floor(td/864e5)%DY_PROMPTS.length];
+  const mb=document.getElementById("dyMoods");
+  mb.innerHTML=`<span class="note" style="align-self:center">ใจวันนี้</span>`+MOODS.map(m=>`<button type="button" data-mood="${m}" aria-pressed="${m===dyMood}">${m}</button>`).join("");
+  mb.querySelectorAll("[data-mood]").forEach(b=>b.onclick=()=>{dyMood=dyMood===b.dataset.mood?"":b.dataset.mood;renderDiary()});
+  document.getElementById("dyCount").textContent=`${S.diary.length} บันทึก`;
+  const box=document.getElementById("dyList");
+  box.innerHTML=S.diary.length?S.diary.map((e,i)=>dyEdit===i
+    ?`<div class="entry"><textarea id="dyEditT" aria-label="แก้ไขไดอารี่" style="min-height:120px">${esc(e.t)}</textarea><div class="meta"><span>${dLong(new Date(e.d))}</span><span><button class="linkbtn" type="button" data-dysv="${i}">บันทึกการแก้ไข</button><button class="linkbtn" type="button" data-dycx="1">ยกเลิก</button></span></div></div>`
+    :`<div class="entry"><div class="meta"><span>${e.m?`<span class="mood">${esc(e.m)}</span>`:""}${dLong(new Date(e.d))} · ${hhmm(e.d)}${e.edited?" · แก้ไขแล้ว":""}</span></div><p>${esc(e.t)}</p><div class="meta"><span></span><span><button class="linkbtn" type="button" data-dyed="${i}">แก้ไข</button>${dyDel===i?`<button class="linkbtn" type="button" data-dyx="${i}" style="color:#b23b3b">ยืนยันลบ</button><button class="linkbtn" type="button" data-dyc="1">ไม่ลบ</button>`:`<button class="linkbtn" type="button" data-dyd="${i}">ลบ</button>`}</span></div></div>`).join("")
+    :'<p class="note" style="margin:0">ยังไม่มีบันทึก เขียนเรื่องของวันนี้ด้านบนได้เลย</p>';
+  box.querySelectorAll("[data-dyed]").forEach(b=>b.onclick=()=>{dyEdit=+b.dataset.dyed;dyDel=null;renderDiary();const t=document.getElementById("dyEditT");t.focus()});
+  box.querySelectorAll("[data-dysv]").forEach(b=>b.onclick=()=>{const t=document.getElementById("dyEditT").value.trim();if(!t)return;const e=S.diary[+b.dataset.dysv];if(e.t!==t){e.t=t;e.edited=Date.now()}dyEdit=null;save();renderDiary()});
+  box.querySelectorAll("[data-dycx]").forEach(b=>b.onclick=()=>{dyEdit=null;renderDiary()});
+  box.querySelectorAll("[data-dyd]").forEach(b=>b.onclick=()=>{dyDel=+b.dataset.dyd;renderDiary()});
+  box.querySelectorAll("[data-dyc]").forEach(b=>b.onclick=()=>{dyDel=null;renderDiary()});
+  box.querySelectorAll("[data-dyx]").forEach(b=>b.onclick=()=>{S.diary.splice(+b.dataset.dyx,1);dyDel=null;dyEdit=null;save();renderDiary()});
+}
+document.getElementById("dySave").onclick=()=>{const ta=document.getElementById("dyText"),t=ta.value.trim();if(!t){ta.focus();return}
+  S.diary.unshift({t,d:Date.now(),m:dyMood});ta.value="";dyMood="";dyDel=null;dyEdit=null;save();renderDiary();
+  const b=document.getElementById("dySave");b.textContent="✓ บันทึกแล้ว";b.classList.add("on");setTimeout(()=>{b.textContent="บันทึกไดอารี่";b.classList.remove("on")},1600)};
 renderAll();renderSaint();renderCate();renderCal();renderDay();
 document.getElementById("goCredits").onclick=()=>{showView("cate");document.getElementById("cardCredits").scrollIntoView({block:"start"})};
 </script>
